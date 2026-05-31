@@ -1,0 +1,90 @@
+Park_name,Date,Label,Statistic,Resolution_type,Unit,Value
+P -2_Total,2026-01-05,Entradas ,sum,daily,Veículos,36.0
+P -2_Total,2026-01-06,Entradas ,sum,daily,Veículos,39.0
+P -2_Total,2026-01-07,Entradas ,sum,daily,Veículos,43.0
+P -2_Total,2026-01-08,Entradas ,sum,daily,Veículos,44.0
+P -2_Total,2026-01-09,Entradas ,sum,daily,Veículos,30.0
+P -2_Total,2026-01-12,Entradas ,sum,daily,Veículos,42.0
+P -2_Total,2026-01-13,Entradas ,sum,daily,Veículos,43.0
+P -2_Total,2026-01-14,Entradas ,sum,daily,Veículos,46.0
+P -2_Total,2026-01-15,Entradas ,sum,daily,Veículos,40.0
+P -2_Total,2026-01-16,Entradas ,sum,daily,Veículos,35.0
+P -2_Total,2026-01-19,Entradas ,sum,daily,Veículos,45.0
+P -2_Total,2026-01-20,Entradas ,sum,daily,Veículos,45.0
+P -2_Total,2026-01-21,Entradas ,sum,daily,Veículos,36.0
+P -2_Total,2026-01-22,Entradas ,sum,daily,Veículos,36.0
+P -2_Total,2026-01-30,Entradas ,sum,daily,Veículos,3.0
+P.Ext_Total,2026-01-01,Saídas Total,sum,daily,Veículos,4.0
+P.Ext_Total,2026-01-02,Saídas Total,sum,daily,Veículos,61.0
+P.Ext_Total,2026-01-03,Saídas Total,sum,daily,Veículos,15.0
+P.Ext_Total,2026-01-04,Saídas Total,sum,daily,Veículos,4.0
+P.Ext_Total,2026-01-05,Saídas Total,sum,daily,Veículos,609.0
+P.Ext_Total,2026-01-06,Saídas Total,sum,daily,Veículos,625.0
+P.Ext_Total,2026-01-07,Saídas Total,sum,daily,Veículos,611.0
+P.Ext_Total,2026-01-08,Saídas Total,sum,daily,Veículos,552.0
+P.Ext_Total,2026-01-09,Saídas Total,sum,daily,Veículos,483.0
+P.Ext_Total,2026-01-10,Saídas Total,sum,daily,Veículos,96.0
+P.Ext_Total,2026-01-11,Saídas Total,sum,daily,Veículos,6.0
+P.Ext_Total,2026-01-12,Saídas Total,sum,daily,Veículos,593.0
+P.Ext_Total,2026-01-13,Saídas Total,sum,daily,Veículos,637.0
+P.Ext_Total,2026-01-14,Saídas Total,sum,daily,Veículos,659.0
+P.Ext_Total,2026-01-15,Saídas Total,sum,daily,Veículos,647.0
+P.Ext_Total,2026-01-16,Saídas Total,sum,daily,Veículos,573.0
+P.Ext_Total,2026-01-17,Saídas Total,sum,daily,Veículos,109.0
+P.Ext_Total,2026-01-18,Saídas Total,sum,daily,Veículos,5.0
+P.Ext_Total,2026-01-19,Saídas Total,sum,daily,Veículos,640.0
+P.Ext_Total,2026-01-20,Saídas Total,sum,daily,Veículos,671.0
+P.Ext_Total,2026-01-21,Saídas Total,sum,daily,Veículos,731.0
+P.Ext_Total,2026-01-22,Saídas Total,sum,daily,Veículos,164.0
+P.Ext_Total,2026-01-30,Saídas Total,sum,daily,Veículos,584.0
+P.Ext_Total,2026-01-31,Saídas Total,sum,daily,Veículos,57.0
+P -2_Total,2026-01-05,Entradas Total,sum,daily,Veículos,40.0
+P -2_Total,2026-01-06,Entradas Total,sum,daily,Veículos,42.0
+P -2_Total,2026-01-07,Entradas Total,sum,daily,Veículos,43.0
+P -2_Total,2026-01-08,Entradas Total,sum,daily,Veículos,44.0
+P -2_Total,2026-01-09,Entradas Total,sum,daily,Veículos,30.0
+P -2_Total,2026-01-12,Entradas Total,sum,daily,Veículos,41.0
+P -2_Total,2026-01-13,Entradas Total,sum,daily,Veículos,43.0
+P -2_Total,2026-01-14,Entradas Total,sum,daily,Veículos,47.0
+P -2_Total,2026-01-15,Entradas Total,sum,daily,Veículos,40.0
+P -2_Total,2026-01-16,Entradas Total,sum,daily,Veículos,35.0
+P -2_Total,2026-01-19,Entradas Total,sum,daily,Veículos,45.0
+P -2_Total,2026-01-20,Entradas Total,sum,daily,Veículos,45.0
+P -2_Total,2026-01-21,Entradas Total,sum,daily,Veículos,36.0
+P -2_Total,2026-01-22,Entradas Total,sum,daily,Veículos,35.0
+P -2_Total,2026-01-30,Entradas Total,sum,daily,Veículos,4.0
+P -1_Total,2026-01-01,Saídas Total,sum,daily,Veículos,1.0
+P -1_Total,2026-01-05,Saídas Total,sum,daily,Veículos,46.0
+P -1_Total,2026-01-06,Saídas Total,sum,daily,Veículos,33.0
+P -1_Total,2026-01-07,Saídas Total,sum,daily,Veículos,47.0
+P -1_Total,2026-01-08,Saídas Total,sum,daily,Veículos,43.0
+P -1_Total,2026-01-09,Saídas Total,sum,daily,Veículos,35.0
+P -1_Total,2026-01-11,Saídas Total,sum,daily,Veículos,1.0
+P -1_Total,2026-01-12,Saídas Total,sum,daily,Veículos,53.0
+P -1_Total,2026-01-13,Saídas Total,sum,daily,Veículos,51.0
+P -1_Total,2026-01-14,Saídas Total,sum,daily,Veículos,54.0
+P -1_Total,2026-01-15,Saídas Total,sum,daily,Veículos,42.0
+P -1_Total,2026-01-16,Saídas Total,sum,daily,Veículos,35.0
+P -1_Total,2026-01-19,Saídas Total,sum,daily,Veículos,52.0
+P -1_Total,2026-01-20,Saídas Total,sum,daily,Veículos,44.0
+P -1_Total,2026-01-21,Saídas Total,sum,daily,Veículos,56.0
+P -1_Total,2026-01-22,Saídas Total,sum,daily,Veículos,9.0
+P -1_Total,2026-01-30,Saídas Total,sum,daily,Veículos,48.0
+P -1_Total,2026-01-31,Saídas Total,sum,daily,Veículos,1.0
+P -1_Total,2026-01-01,Saídas ,sum,daily,Veículos,1.0
+P -1_Total,2026-01-05,Saídas ,sum,daily,Veículos,44.0
+P -1_Total,2026-01-06,Saídas ,sum,daily,Veículos,30.0
+P -1_Total,2026-01-07,Saídas ,sum,daily,Veículos,46.0
+P -1_Total,2026-01-08,Saídas ,sum,daily,Veículos,36.0
+P -1_Total,2026-01-09,Saídas ,sum,daily,Veículos,32.0
+P -1_Total,2026-01-11,Saídas ,sum,daily,Veículos,1.0
+P -1_Total,2026-01-12,Saídas ,sum,daily,Veículos,48.0
+P -1_Total,2026-01-13,Saídas ,sum,daily,Veículos,47.0
+P -1_Total,2026-01-14,Saídas ,sum,daily,Veículos,50.0
+P -1_Total,2026-01-15,Saídas ,sum,daily,Veículos,41.0
+P -1_Total,2026-01-16,Saídas ,sum,daily,Veículos,32.0
+P -1_Total,2026-01-19,Saídas ,sum,daily,Veículos,48.0
+P -1_Total,2026-01-20,Saídas ,sum,daily,Veículos,41.0
+P -1_Total,2026-01-21,Saídas ,sum,daily,Veículos,53.0
+P -1_Total,2026-01-22,Saídas ,sum,daily,Veículos,8.0
+P -1_Total,2026-01-30,Saídas ,sum,daily,Veículos,48.0

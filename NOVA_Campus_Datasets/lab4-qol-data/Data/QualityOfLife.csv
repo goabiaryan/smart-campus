@@ -1,0 +1,888 @@
+﻿ID;Freguesia;Satisf_public_transport;Sastif_artistic_events;Satisf_accessibility;Satisf_parking;Satisf_police;Satisf_clean_publicspace;Satisf_noise_level;Satisf_quant_billboard;Satisf_health_serv;Satisf_dist_health_house;Satisf_air_qual;Satisf_recycling;Satisf_num_greenspaces;Satisf_maint_greenspaces;Satisf_cyclelanes;Gender;Age_range;Satisf_global_freguesia
+0;Areeiro;1;1;1;1;1;1;3;1;1;3;3;1;2;1;1;Feminino;Entre 60 anos e 69 anos;1
+1;Alvalade;1;1;1;1;1;1;2;2;2;2;1;2;1;1;2;Feminino;Entre 40 e 49 anos;1
+2;Penha de França;4;3;4;2;2;3;3;1;3;3;2;4;4;3;2;Masculino;Entre 30 e 39 anos;4
+3;Areeiro;3;2;2;1;1;1;1;1;3;3;3;3;1;1;3;Feminino;Entre 30 e 39 anos;2
+4;Lumiar;3;3;3;1;3;4;3;3;4;3;4;2;3;4;5;Masculino;Entre 40 e 49 anos;2
+5;Alvalade;3;2;3;1;3;4;3;3;4;3;1;2;1;3;3;Feminino;Entre 30 e 39 anos;3
+6;Areeiro;1;1;1;1;1;1;2;2;2;2;2;2;1;1;1;Feminino;Entre 50 e 59 anos;1
+7;Belém;2;2;2;1;2;2;3;3;3;3;4;4;4;4;2;Masculino;Entre 40 e 49 anos;5
+8;Belém;2;2;1;1;1;1;1;1;1;3.236413043;1;1;1;1;1;Feminino;Entre 50 e 59 anos;2
+9;Areeiro;4;4;4;2;2;4;3;2;3;3;3;4;4;3;4;Masculino;Mais de 69 anos;3
+10;Avenidas Novas;3;2;1;3;1;1;3;3;4;3.236413043;3;1;3;4;3;Feminino;Entre 60 anos e 69 anos;2
+11;Alvalade;5;5;3;4;4;5;3;2;5;5;3;5;4;5;5;Masculino;Entre 40 e 49 anos;5
+12;Alvalade;3;5;2;2;1;1;1;1;5;3;1;4;1;1;1;Masculino;Entre 40 e 49 anos;3
+13;Areeiro;4;4;3;1;3;3;4;3;4;3.236413043;3;4;3;4;4;Masculino;Entre 50 e 59 anos;4
+14;Arroios;3;4;4;4;3;4;4;5;5;3;4;5;2;3;5;Masculino;Entre 30 e 39 anos;5
+15;Alvalade;2;2;2;2;2;1;1;2;3;3;2.232265446;3;2;1;1;Feminino;Entre 50 e 59 anos;3
+16;Santo António;2;3;1;2;2;1.993166287;1;1;2;1;1;1;1;1;2;Feminino;Entre 60 anos e 69 anos;1
+17;São Domingos de Benfica;1;2;2;1;1;1;2;1;1;3.236413043;2;2;2;1;1;Masculino;Entre 50 e 59 anos;1
+18;Alvalade;3;3;2;2;3;3;2;2;3;3;2;3;3;3;3;Masculino;Entre 30 e 39 anos;3
+19;Benfica;2;3;2;1;2;2;2;3;2;2;2;2;3;2;2;Feminino;Entre 50 e 59 anos;2
+20;Alvalade;5;5;5;5;5;5;5;5;5;5;5;5;5;5;5;Masculino;Entre 30 e 39 anos;5
+21;Alvalade;5;5;5;5;5;5;5;5;5;5;5;5;5;5;5;Feminino;Entre 30 e 39 anos;5
+22;Areeiro;2;3;1;2;1;2;3;2;3;3.236413043;3;4;2;3;2.79261025;Feminino;Mais de 69 anos;4
+23;Alvalade;2;3;1;1;2;4;3;2;2;4;3;5;5;5;4;Feminino;Entre 30 e 39 anos;5
+24;Olivais;4;2;2;2;2;2;1;1;1;3;1;2;2;2;4;Masculino;Entre 40 e 49 anos;3
+25;Areeiro;2;2;1;1;1;2;2;1;2;3.236413043;2;2;4;4;2;Feminino;Entre 50 e 59 anos;4
+26;Areeiro;3;4;2;1;1;4;3;1;4;4;3;2;2;5;2;Feminino;Entre 30 e 39 anos;4
+27;Misericórdia;2;2;1;1;1;2;3;2;2;3.236413043;1;2;1;1;3;Masculino;Entre 40 e 49 anos;3
+28;Arroios;4;4;2;4;2;1;2;1;4;5;2;1;3;2;5;Masculino;Entre 30 e 39 anos;4
+29;Areeiro;2;1;3;1;2;1;2;1;2;5;5;3;5;3;1;Masculino;Entre 30 e 39 anos;4
+30;Belém;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;Masculino;Entre 50 e 59 anos;2
+31;Arroios;5;5;1;5;4;2;1;1;4;4;1;4;1;5;5;Masculino;Entre 50 e 59 anos;4
+32;Benfica;3;3;2;2;3;2;3;2;2;5;3;3;3;3;3;Feminino;Entre 30 e 39 anos;4
+33;Areeiro;4;4;1;5;3;5;4;4;3;5;4;5;4;5;5;Masculino;Entre 40 e 49 anos;5
+34;Areeiro;4;4;1;1;3;4;3;2;4;5;4;4;1;3;2;Feminino;Entre 50 e 59 anos;4
+35;Areeiro;4;5;1;4;3;1;3;3;4;3.236413043;3;3;4;2;3;Feminino;Mais de 69 anos;1
+36;Areeiro;5;3;3;3;3;4;4;4;5;3.236413043;3;4;4;4;4;Masculino;Mais de 69 anos;4
+37;Arroios;3;2;2;5;3;3;1;1;3;3;1;4;4;3;5;Masculino;Entre 30 e 39 anos;4
+38;Avenidas Novas;1;2.587628866;1.760869565;1;1;2;3;3;3;3.236413043;3;1;3;2;1;Masculino;Entre 40 e 49 anos;4
+39;Areeiro;4;3;1;2;2;2;2;2;2;3.236413043;2;1;3;2;3;Masculino;Mais de 69 anos;2
+40;Areeiro;3;3;1;3;3;2;3;3;4;4;4;4;4;4;3;Masculino;Entre 50 e 59 anos;3
+41;Areeiro;4;3;1;1;1;2;3;4;1;3;3;1;4;2;1;Masculino;Entre 60 anos e 69 anos;1
+42;Areeiro;2;2;2;1;2;3;1;2;2;5;4;3;3;2;3;Feminino;Entre 40 e 49 anos;3
+43;Areeiro;1;2;1;1;1;1;1;1;2;1;2;3;1;1;2;Masculino;Entre 30 e 39 anos;1
+44;Areeiro;5;3;4;4;2;2;2;2;5;5;2;5;5;5;5;Feminino;Entre 40 e 49 anos;5
+45;Areeiro;4;4;3;3;1;2;2;1;3;3;2;3;2;3;2;Masculino;Entre 50 e 59 anos;3
+46;Avenidas Novas;3;3;1;3;2;3;3;2;3;3;2;3;3;3;3;Masculino;Entre 30 e 39 anos;3
+47;Areeiro;3;2;2;2;2;2;2;2;2;3.236413043;2.232265446;3;1;2;3;Masculino;Entre 50 e 59 anos;3
+48;Areeiro;5;5;5;5;4;5;5;5;5;5;1;5;5;5;1;Masculino;Entre 40 e 49 anos;5
+49;Estrela;3;3;1;1;3;3;5;3;3;3;3;3;3;3;3;Feminino;Entre 50 e 59 anos;1
+50;Alvalade;2;2;2;2;2;2;2;2;2;2;2;2;3;3;3;Feminino;Entre 40 e 49 anos;3
+51;Areeiro;4;1;2;2;1;2;3;1;2;2;2;1;2;1;2;Feminino;Entre 60 anos e 69 anos;2
+52;Arroios;2;3;2;2;4;3;3;2;3;3.236413043;2;2;4;4;2.79261025;Feminino;Mais de 69 anos;3
+53;Misericórdia;4;4;1;4;4;5;2;2;5;1;3;4;4;2;5;Masculino;Entre 60 anos e 69 anos;5
+54;Areeiro;4;2;1;1;1;1;1;2;2;3;2;3;1;1;1;Masculino;Entre 60 anos e 69 anos;2
+55;Areeiro;3;3;1;1;3;3;1;2;4;3.236413043;1;3;1;4;1;Feminino;Entre 18 e 29 anos;1
+56;Belém;2;4;1;1;2;2;2;3;4;4;3;4;4;2;3;Feminino;Entre 40 e 49 anos;3
+57;Areeiro;3;2;2;1;1;2;2;1;2;3;3;3;3;3;2;Feminino;Entre 50 e 59 anos;3
+58;Alvalade;2;2;1;1;1;1;2;1;2;4;1;2;3;1;2;Masculino;Entre 50 e 59 anos;2
+59;Estrela;1;1;2;1;2;3;1;1;3;3;3;3;3;1;1;Feminino;Entre 50 e 59 anos;3
+60;Areeiro;4;3;1;5;2;3;1;1;4;5;1;1;3;3;1;Masculino;Entre 50 e 59 anos;3
+61;Lumiar;3;3;3;1;3;4;3;3;4;3;4;2;3;4;5;Masculino;Entre 40 e 49 anos;2
+62;Areeiro;3;2;1;1;2;1;1;1;2;3;2;2;2;3;2;Feminino;Entre 40 e 49 anos;2
+63;Alvalade;3;3;2;2;2;2;2;3;2;4;2;2;2;2;3;Feminino;Entre 40 e 49 anos;3
+64;Areeiro;5;3;4;4;2;4;4;1;2;3;4;4;2;1;5;Masculino;Entre 60 anos e 69 anos;1
+65;Areeiro;3;3;2;1;2;3;3;3;4;5;4;4;3;3;2;Feminino;Entre 40 e 49 anos;3
+66;Areeiro;4;3;3;5;4;4;3;3;4;4;3;4;4;2;3;Masculino;Entre 50 e 59 anos;3
+67;Penha de França;3;2;2;5;3;3;3;2;3;3;2;3;3;3;3;Feminino;Entre 18 e 29 anos;4
+68;Areeiro;2;2.587628866;1;1;1;2;2;2;1;2;2;1;2;2;2;Feminino;Entre 50 e 59 anos;2
+69;Alvalade;3;2;3;2;4;4;4;4;4;5;4;4;5;4;5;Feminino;Entre 40 e 49 anos;4
+70;Areeiro;4;3;3;3;2;3;3;2;3;5;2;2;3;3;3;Feminino;Entre 40 e 49 anos;2
+71;Areeiro;4;1;1;5;2;3;2;4;5;5;2;2;4;2;3;Masculino;Entre 30 e 39 anos;2
+72;Areeiro;5;3;4;4;4;5;4;4;4;5;4;5;4;5;1;Masculino;Entre 40 e 49 anos;3
+73;Areeiro;1;1;1;1;1;1;1;1;1;2;1;2;1;1;2;Feminino;Entre 60 anos e 69 anos;1
+74;Arroios;1;1;1;1;1;1;1;1;1;4;3;2;3;1;1;Feminino;Entre 50 e 59 anos;1
+75;Areeiro;2;2;2;2;2;2;2;2;3;3;3;3;2;2;3;Feminino;Entre 50 e 59 anos;2
+76;Alvalade;4;4;2;4;3;3;2;2;4;5;3;4;3;3;4;Feminino;Entre 40 e 49 anos;3
+77;Areeiro;2;1;1;1;1;2;2;1;2;4;3;2;2;2;1;Masculino;Entre 30 e 39 anos;2
+78;Areeiro;5;5;1;1;2;5;2;1;1;5;1;5;1;5;5;Feminino;Entre 30 e 39 anos;5
+79;Areeiro;1;2;2;1;2;2;3;2;3;2;2;3;2;3;1;Masculino;Entre 40 e 49 anos;3
+80;Campo de Ourique;2;1;1;1;1;2;1;2;1;2;2;2;2;2;2;Feminino;Entre 50 e 59 anos;2
+81;Campo de Ourique;3;1;1;1;1;3;2;2;2;4;3;4;3;3;2;Feminino;Entre 50 e 59 anos;3
+82;Alvalade;3;2;1;1;2;3;2;2;2;4;2;3;4;2;1;Feminino;Entre 40 e 49 anos;5
+83;Santo António;2;3;1;2;2;1.993166287;1;1;2;1;1;1;1;1;2;Feminino;Entre 60 anos e 69 anos;1
+84;São Domingos de Benfica;3;3;3;2;3;3;3;3;4;3;2;2;3;3;3;Masculino;Entre 30 e 39 anos;3
+85;Areeiro;2;2;1;2;1;2;2;1;2;3;2;3;3;2.408;3;Feminino;Entre 40 e 49 anos;3
+86;Areeiro;3;3;2;2;1;1;1;1;2;3;2;2;3;2;4;Feminino;Entre 60 anos e 69 anos;2
+87;Areeiro;3;3;1;1;1;2;3;3;4;3;3;3;2;3;3;Masculino;Entre 50 e 59 anos;3
+88;Alvalade;1;3;2;2;1;4;3;1;4;5;1;3;4;5;5;Feminino;Entre 40 e 49 anos;5
+89;Estrela;4;3;1;1;3;2;3;3;4;4;4;3;3;3;2;Feminino;Entre 40 e 49 anos;5
+90;Alvalade;4;4;1;3;2;2;1;2;3;5;1;2;3;3;5;Feminino;Entre 30 e 39 anos;4
+91;Areeiro;4;4;1;2;1;2;2;3;2;3;3;3;4;4;4;Masculino;Entre 40 e 49 anos;4
+92;Areeiro;1;4;1.760869565;1;1;1;4;4;3;4;4;5;4;4;3;Masculino;Entre 18 e 29 anos;1
+93;Areeiro;3;3;4;3;2;4;3;3;3;4;2;3;3;2;3;Masculino;Entre 40 e 49 anos;3
+94;Estrela;3;2;1;1;2;2;1;3;3;4;3;1;3;2;4;Masculino;Entre 50 e 59 anos;2
+95;Areeiro;2;1;2;1;2;1;2;2;1;1;1;2;2;2;1;Feminino;Entre 40 e 49 anos;2
+96;Areeiro;1;1;1;1;1;2;2;1;2;1;2;2;1;1;1;Feminino;Entre 30 e 39 anos;1
+97;Areeiro;3;2;3;3;1;1.993166287;1;2;2.672768879;4;3;1;4;2;4;Masculino;Entre 30 e 39 anos;1
+98;São Domingos de Benfica;3;3;3;2;3;4;2;3;4;4;2;4;3;3;5;Feminino;Entre 30 e 39 anos;4
+99;Areeiro;4;5;3;3;4;4;4;2;4;3;4;4;5;5;4;Feminino;Entre 30 e 39 anos;5
+100;Alvalade;2;3;1;1;1;1;2;3;3;4;4;3;3;3;4;Feminino;Entre 40 e 49 anos;3
+101;Campolide;3;1;1;1;2;1;2;1;2;2;2;2;2;2;2;Masculino;Entre 50 e 59 anos;3
+102;Areeiro;1;2.587628866;1.760869565;1;2.06833713;1;1;1.924571429;1;3.236413043;1;1;1;2.408;1;Feminino;Mais de 69 anos;1
+103;Campolide;2;2;1;2;1;1;1;1;2;2;1;1;1;1;2;Feminino;Entre 40 e 49 anos;1
+104;Areeiro;2;1;2;2;1;1;1;1;2;2;1;2;2;1;2;Masculino;Entre 30 e 39 anos;2
+105;São Domingos de Benfica;4;3;1;3;4;4;2;2;4;4;2;2;4;4;4;Feminino;Entre 50 e 59 anos;1
+106;São Domingos de Benfica;1;2;1;1;2;1;2;1;2;3.236413043;2;1;2;2;2;Feminino;Entre 30 e 39 anos;1
+107;Estrela;3;2;2;2;2;2;3;2;3;2;3;2;3;2;2;Feminino;Entre 60 anos e 69 anos;2
+108;Alvalade;5;5;5;5;5;5;5;5;5;5;5;5;5;5;5;Masculino;Entre 60 anos e 69 anos;5
+109;Alvalade;5;5;5;5;5;5;5;5;5;5;5;5;5;5;5;Masculino;Entre 18 e 29 anos;5
+110;Alvalade;5;5;5;5;5;5;5;5;5;5;5;5;5;5;5;Masculino;Entre 18 e 29 anos;5
+111;Alvalade;1;1;1;1;1;1;1;2;1;2;1;2;1;1;2;Feminino;Entre 60 anos e 69 anos;1
+112;Arroios;2;2;1;1;1;2;1;2;1;1;1;2;2;2;2.79261025;Feminino;Entre 18 e 29 anos;2
+113;Areeiro;3;2;1;1;1;2;3;3;2;2;3;3;1;1;1;Feminino;Entre 30 e 39 anos;3
+114;Campo de Ourique;2;2;2;1;1;2;3;2;2;3;3;1;2;2;1;Masculino;Entre 40 e 49 anos;3
+115;Alvalade;2;3;3;2;3;3;2;3;3;3;3;3;3;3;3;Masculino;Entre 30 e 39 anos;3
+116;Areeiro;2;2;1;1;2;2;1;2;2;3.236413043;1;2;2;3;3;Masculino;Entre 60 anos e 69 anos;2
+117;Areeiro;4;2;1;3;1;4;2;3;4;5;5;3;3;3;1;Feminino;Entre 18 e 29 anos;1
+118;Penha de França;3;3;1;1;1;1;3;2;1;2;2;3;1;1;1;Feminino;Entre 50 e 59 anos;1
+119;Areeiro;4;4;2;1;1;2;3;1;3;3.236413043;3;4;3;1;3;Masculino;Entre 50 e 59 anos;3
+120;Alvalade;3;3;3;3;3;3;1;3;3;3;3;3;3;2.408;3;Masculino;Entre 18 e 29 anos;2.70608496
+121;Areeiro;3;2;1;3;1;2;3;1;2;3.236413043;3;2;5;4;2.79261025;Feminino;Mais de 69 anos;3
+122;São Domingos de Benfica;2;2;1;1;1;2;2;2;3;4;4;1;2;2;1;Masculino;Entre 40 e 49 anos;2.70608496
+123;Areeiro;3;3;2;2;1;2;2;2;3;3;3;4;3;3;4;Masculino;Entre 40 e 49 anos;3
+124;Avenidas Novas;3;2;2;2;1;4;4;1;2;2;1;1;2;2;5;Masculino;Entre 18 e 29 anos;3
+125;São Domingos de Benfica;1;3;1;1;2;1;2;3;2;5;2;4;4;4;1;Feminino;Entre 30 e 39 anos;4
+126;Areeiro;2;3;3;2;2;4;3;3;4;3;3;3;5;4;4;Feminino;Entre 40 e 49 anos;3
+127;Alvalade;2;2;1;2;1;1;1;2;2;2;1;1;2;1;1;Feminino;Entre 40 e 49 anos;2
+128;Areeiro;3;2;2;2;2;2;2;2;3;3;3;3;3;3;1;Masculino;Entre 60 anos e 69 anos;3
+129;Areeiro;3;3;2;2;1;2;3;3;2;3;2;3;3;2;2;Feminino;Entre 30 e 39 anos;3
+130;Belém;3;3;1;4;2;2;2;2;3;4;5;4;4;4;5;Masculino;Entre 18 e 29 anos;2.70608496
+131;São Domingos de Benfica;4;3;2;2;3;2;4;4;4;3.236413043;1;3;3;3;4;Feminino;Entre 30 e 39 anos;4
+132;Areeiro;3;2;1;2;2;3;2;2;3;4;2;2;3;3;3;Masculino;Entre 60 anos e 69 anos;2
+133;São Domingos de Benfica;1;2;1;1;1;3;2;3;3;4;2;4;2;3;4;Feminino;Entre 60 anos e 69 anos;2
+134;São Domingos de Benfica;2;3;1;1;2;2;3;2;3;3;3;3;2;2;3;Masculino;Entre 40 e 49 anos;2
+135;Areeiro;3;3;1;1;1;2;1;3;4;4;1;4;3;3;3;Feminino;Entre 30 e 39 anos;2
+136;Areeiro;3;4;2;3;3;2;1;2;3;5;3;4;4;4;5;Masculino;Entre 50 e 59 anos;4
+137;Alvalade;5;2;2;2;2;2;2;1;3;3;2;1;4;4;3;Masculino;Entre 50 e 59 anos;1
+138;Areeiro;3;5;4;3;1;4;2;1;5;3;1;5;5;4;5;Masculino;Entre 60 anos e 69 anos;5
+139;Campo de Ourique;1;1;1;1;2;1;1;1;1;2;1;2;2;2;2;Feminino;Entre 50 e 59 anos;2
+140;São Domingos de Benfica;2;4;2;5;4;2;2;2;4;3;3;3;4;3;2;Masculino;Entre 50 e 59 anos;4
+141;São Domingos de Benfica;5;4;5;4;5;1;1;1;5;3;2;3;5;2;5;Masculino;Entre 30 e 39 anos;4
+142;Avenidas Novas;3;3;3;3;1;1;4;4;4;3;3;4;4;4;5;Masculino;Mais de 69 anos;4
+143;Areeiro;1;2;3;3;3;2;2;3;2;1;2;1;1;2;2;Feminino;Mais de 69 anos;2
+144;Areeiro;2;1;2;2;1;1;2;1;2;2;2;2;2;2;2;Feminino;Entre 30 e 39 anos;2
+145;Alvalade;4;5;5;5;5;5;5;5;5;5;5;5;5;5;5;Feminino;Entre 50 e 59 anos;5
+146;São Domingos de Benfica;1;1;1;1;1;2;1;1;2;2;1;1;1;1;2;Feminino;Entre 50 e 59 anos;1
+147;Campo de Ourique;1;4;1;1;2;1;2;2;4;4;2;3;2;2;2;Feminino;Entre 60 anos e 69 anos;3
+148;Alvalade;2;3;2;2;3;3;3;3;3;3;2;3;4;4;3;Masculino;Entre 30 e 39 anos;4
+149;Areeiro;3;3;1;1;1;2;1;2;2;2;1;2;2;2;2;Feminino;Entre 40 e 49 anos;2
+150;Alvalade;4;3;2;2;2;2;1;3;5;5;1;4;3;4;3;Feminino;Entre 30 e 39 anos;4
+151;Areeiro;3;3;2;1;1;2;1;1;2;2;2;3;2;2;3;Feminino;Entre 30 e 39 anos;2
+152;Areeiro;3;3;2;1;1;2;1;1;2;2;2;3;2;2;3;Feminino;Entre 30 e 39 anos;2
+153;Campo de Ourique;4;4;2;2;4;1;1;1;3;4;3;2;2;4;3;Masculino;Entre 30 e 39 anos;3
+154;Penha de França;3;3;1;1;2;2;2;2;3;2;1;2;1;2;1;Masculino;Entre 60 anos e 69 anos;2
+155;Areeiro;3;3;3;2;2;2;4;1;4;5;4;3;4;4;3;Masculino;Entre 40 e 49 anos;4
+156;São Domingos de Benfica;4;2;1;1;3;3;2;1;4;3;2;2;2;2;3;Feminino;Entre 18 e 29 anos;5
+157;Alcântara;2;1;1;1;3;4;1;3;4;5;4;3;5;2;3;Feminino;Entre 40 e 49 anos;4
+158;Belém;1;4;3;3;2;2;4;1;1;5;5;3;2;3;2;Masculino;Mais de 69 anos;2
+159;Areeiro;4;2;3;1;1;2;2;2;1;4;1;1;2;3;1;Feminino;Entre 50 e 59 anos;1
+160;Areeiro;4;3;4;3;3;4;3;1;4;3.236413043;3;4;4;5;2;Feminino;Entre 30 e 39 anos;4
+161;Campo de Ourique;3;4;4;4;4;5;3;2;3;4;4;4;3;5;4;Masculino;Entre 30 e 39 anos;4
+162;Areeiro;5;5;4;2;3;3;3;1;3;4;4;4;4;4;3;Masculino;Entre 50 e 59 anos;2
+163;Arroios;2;3;3;1;3;3;3;2;2;4;3;2;4;3;3;Feminino;Entre 40 e 49 anos;3
+164;Areeiro;2;1;1;1;1;1;1;2;2;2;1;1;2;1;2;Feminino;Entre 30 e 39 anos;1
+165;Areeiro;4;3;2;1;1;3;3;3;2;3;3;3;2;2;3;Feminino;Entre 40 e 49 anos;3
+166;Areeiro;1;1;2;1;1;1;1;1;2;3;1;1;2;1;1;Masculino;Entre 40 e 49 anos;1
+167;Avenidas Novas;4;3;3;4;2;4;2;1;3;3;3;4;5;4;4;Masculino;Entre 50 e 59 anos;4
+168;Areeiro;1;1;1;1;1;3;2;2;2;3.236413043;1;3;2;1;1;Masculino;Entre 50 e 59 anos;2
+169;Areeiro;2;1;2;1;1;1;2;1;1;2;1;1;2;2;1;Feminino;Entre 30 e 39 anos;1
+170;Arroios;4;4;4;5;3;4;4;4;3;4;1;4;4;4;5;Masculino;Entre 18 e 29 anos;5
+171;Alvalade;4;4;1;1;2;3;2;1;4;5;4;4;5;3;4;Feminino;Mais de 69 anos;4
+172;Alvalade;3;2;1;1;2;2;2;2;3;3;2;4;4;3;4;Feminino;Entre 60 anos e 69 anos;4
+173;São Domingos de Benfica;4;3;1;3;3;4;3;3;3;4;3;3;3;3;3;Feminino;Entre 40 e 49 anos;4
+174;Areeiro;2;2;1;2;1;1;1;1;1;1;1;1;2.668187001;1;2;Masculino;Entre 30 e 39 anos;1
+175;Lumiar;4;4;3;3;3;3;3;3;2;3;2;4;5;5;4;Masculino;Mais de 69 anos;3
+176;Areeiro;4;3;2;3;4;2;1;1;4;5;1;4;3;5;4;Feminino;Entre 30 e 39 anos;3
+177;Areeiro;2;4;2;1;1;3;3;2;2;4;3;3;3;2;3;Feminino;Entre 60 anos e 69 anos;3
+178;Areeiro;3;1;2;2;2;3;3;1;3;2;3;4;3;3;2;Masculino;Mais de 69 anos;4
+179;Alcântara;5;5;5;2.151202749;5;1;1;1;5;3;1;2;4;4;5;Feminino;Entre 40 e 49 anos;5
+180;Santo António;1;1;1;1;1;2;1;1;3;3.236413043;1;1;3;2;4;Feminino;Entre 60 anos e 69 anos;2
+181;Estrela;1;3;3;1;2;1;2;2;2;5;3;3;4;3;1;Masculino;Entre 30 e 39 anos;4
+182;Campo de Ourique;5;4;4;5;4;4;5;5;5;5;5;4;5;5;4;Feminino;Entre 40 e 49 anos;5
+183;Belém;3;2;1;1;2;1;2;2;3;3;2;2;3;3;3;Masculino;Mais de 69 anos;3
+184;Alvalade;4;3;3;4;4;4;2;3;4;5;3;4;5;5;5;Feminino;Entre 40 e 49 anos;5
+185;Avenidas Novas;5;3;1;3;1;2;2;2;4;3.236413043;3;3;3;2;5;Masculino;Entre 50 e 59 anos;4
+186;Alvalade;3;3;3;5;5;5;2;3;4;5;2;4;5;5;5;Feminino;Entre 40 e 49 anos;5
+187;Parque das Nações;3;3;4;4;4;4;4;4;4;4;4;4;4;4;4;Masculino;Entre 30 e 39 anos;4
+188;Avenidas Novas;2;1;1;3;1;1;1;2;3;3;1;2;1;1;4;Feminino;Entre 40 e 49 anos;2
+189;Avenidas Novas;3;3;1;1;2;3;2;2;3;3.236413043;4;2;4;4;4;Masculino;Mais de 69 anos;3
+190;Alvalade;3;3;3;3;3;3;3;3;3;3;2;2;3;3;3;Masculino;Mais de 69 anos;3
+191;Alvalade;2;4;2;1;2;3;5;1;3;3;3;1;4;4;1;Masculino;Entre 60 anos e 69 anos;1
+192;Areeiro;5;3;1;1;2;3;2;2;3;5;4;3;3;3;3;Masculino;Entre 40 e 49 anos;4
+193;Santa Maria Maior;3;4;2;2;2;2;3;2;2;3;3;4;3;3;3;Feminino;Entre 60 anos e 69 anos;4
+194;São Vicente;2;2;2;1;1;4;4;3;5;5;4;3;2;2;1;Masculino;Entre 40 e 49 anos;4
+195;Avenidas Novas;5;5;4;4;1;4;4;4;5;3.236413043;4;4;5;5;5;Feminino;Entre 60 anos e 69 anos;5
+196;Avenidas Novas;3;2;1;1;1;3;2;1;3;3;2;3;1;3;3;Feminino;Entre 50 e 59 anos;2
+197;Avenidas Novas;4;4;2;2;1;1;1;1;4;3;1;2;4;4;4;Feminino;Entre 50 e 59 anos;3
+198;Areeiro;4;2;1;5;3;2;4;4;3;5;1;4;2;3;2;Feminino;Entre 30 e 39 anos;3
+199;Areeiro;4;4;2;4;2;4;4;1;3;3;4;4;4;4;4;Masculino;Entre 30 e 39 anos;4
+200;Areeiro;4;5;3;4;3;3;2;2;4;5;4;4;3;4;5;Feminino;Entre 50 e 59 anos;4
+201;Alvalade;5;4;4;5;5;4;3;3;5;5;3;5;5;5;5;Masculino;Entre 40 e 49 anos;5
+202;Beato;1;1;1;1;3;2;2;1;2;4;1;1;1;1;1;Masculino;Entre 30 e 39 anos;1
+203;Alvalade;5;5;5;5;5;5;5;5;5;5;5;5;5;5;5;Masculino;Entre 30 e 39 anos;5
+204;Alvalade;5;5;5;5;5;5;5;5;5;5;5;5;5;5;5;Masculino;Entre 30 e 39 anos;5
+205;Campo de Ourique;3;2;2;1;2;2;1;2;3;4;3;3;2;1;2;Feminino;Entre 40 e 49 anos;3
+206;Alvalade;4;4;3;1;3;3;3;4;4;3.236413043;2;5;3;4;5;Feminino;Entre 18 e 29 anos;4
+207;Estrela;3;1;2;1;4;3;1;1;3;3.236413043;1;2;1;2;2;Feminino;Entre 40 e 49 anos;2
+208;Avenidas Novas;2;1;2;1;3;2;1;1;3;3.236413043;1;2;1;1;3;Feminino;Entre 40 e 49 anos;2
+209;Areeiro;4;3;2;2;2;2;2;2;5;5;4;3;3;3;4;Feminino;Entre 40 e 49 anos;4
+210;Penha de França;4;4;3;4;3;4;4;4;3;3.236413043;4;5;4;4;4;Masculino;Entre 30 e 39 anos;4
+211;Campo de Ourique;3;3;2;2;4;3;4;4;4;4;3;4;3;4;3;Feminino;Mais de 69 anos;4
+212;Ajuda;1;1;1;2;1;2;2;1;2;1;1;1;1;1;1;Feminino;Entre 30 e 39 anos;1
+213;Areeiro;4;3;3;3;3;2;2;2;3;4;4;3;3;4;3;Feminino;Entre 50 e 59 anos;3
+214;Belém;1;1;1;4;1;1;3;1;1;2;4;5;5;1;5;Masculino;Entre 18 e 29 anos;4
+215;Belém;2;4;2;2;3;4;4;4;4;4;4;4;5;5;2;Feminino;Entre 40 e 49 anos;5
+216;Areeiro;3;1;1;3;2;4;1;1;3;2;2;3;2;2;3;Masculino;Entre 30 e 39 anos;3
+217;Parque das Nações;3;3;3;3;1;2;2;1;1;3.236413043;3;3;3;3;1;Masculino;Mais de 69 anos;2
+218;Belém;1;1;1;1;1;1;2;1.924571429;2;3.236413043;2.232265446;2;2;2;1;Masculino;Entre 60 anos e 69 anos;2
+219;Campo de Ourique;3;3;1;3;3;3;4;4;4;4;5;5;1;1;3;Feminino;Mais de 69 anos;1
+220;Areeiro;3;3;4;2;2;2;3;3;4;3;3;3;3;2;4;Masculino;Entre 60 anos e 69 anos;2
+221;Avenidas Novas;4;3;3;1;3;3;4;4;4;3;5;4;5;3;1;Masculino;Entre 18 e 29 anos;4
+222;Areeiro;2;3;2;2;2;4;3;3;2;5;3;4;4;4;2;Feminino;Entre 50 e 59 anos;5
+223;Avenidas Novas;2;1;1;1;1;3;1;2;2;3;2;2;4;4;1;Feminino;Entre 50 e 59 anos;1
+224;Avenidas Novas;3;3;1;1;2;3;2;1;1;5;2;3;2;2;1;Feminino;Entre 40 e 49 anos;3
+225;Areeiro;4;4;2;2;4;3;3;2;4;4;4;3;4;4;3;Masculino;Entre 60 anos e 69 anos;4
+226;Alvalade;3;3;3;5;5;5;2;3;4;5;2;5;5;5;5;Feminino;Entre 40 e 49 anos;5
+227;Areeiro;1;1;1;1;1;1;2;1;1;3.236413043;2;1;2;1;2;Feminino;Entre 50 e 59 anos;1
+228;Santo António;3;3;1;1;2;1;2;1;3;4;3;4;2;2;3;Masculino;Mais de 69 anos;4
+229;Estrela;2;3;1;3;3;3;1;1;1;3;1;1;3;1;3;Feminino;Mais de 69 anos;3
+230;Areeiro;2.671607754;2;1;4;4;5;4;5;4;3.236413043;4;3;2;3;3;Feminino;Entre 60 anos e 69 anos;3
+231;Areeiro;1;1;1;1;1;1;1;1;1;1;1;1;2;2;1;Feminino;Entre 40 e 49 anos;1
+232;Belém;4;3;2;5;3;2;2;1;3;4;4;5;5;4;3;Feminino;Entre 18 e 29 anos;4
+233;Avenidas Novas;5;5;3;3;4;5;4;2;5;3.236413043;4;5;5;5;2.79261025;Feminino;Mais de 69 anos;5
+234;Areeiro;4;3;2;2;3;3;4;2;3;4;4;4;4;4;2.79261025;Feminino;Entre 50 e 59 anos;4
+235;Alvalade;3;3;2;3;3;3;2;2;4;3;3;4;4;4;3;Feminino;Mais de 69 anos;4
+236;Arroios;3;2;1;1;2;2;2;1;3;3;2;3;3;1;3;Feminino;Entre 50 e 59 anos;1
+237;Areeiro;3;3;3;3;1;1;1;1;3;3;3;1;1;1;5;Prefiro não dizer;Entre 30 e 39 anos;2
+238;Alvalade;4;4;3;2;4;3;3;3;3;3.236413043;3;4;4;4;2.79261025;Feminino;Mais de 69 anos;5
+239;Alcântara;3;3;1;3;2;1;2;2;5;5;1;4;5;1;1;Masculino;Entre 40 e 49 anos;3
+240;Alvalade;1;2;1;1;1;1;1;1;2;3.236413043;1;1;1;1;1;Feminino;Entre 50 e 59 anos;1
+241;Estrela;2;3;1;1;1;2;2;2;3;5;4;4;5;5;4;Feminino;Entre 40 e 49 anos;4
+242;Ajuda;3;3;3;2;2;2;3;3;4;5;2;1;3;2;1;Feminino;Entre 18 e 29 anos;3
+243;Areeiro;2;1;1;1;1;1;1;1.924571429;2.672768879;3.236413043;2.232265446;2;2;2;2;Feminino;Entre 50 e 59 anos;2
+244;Alvalade;3;4;2;3;1;4;4;4;3;3;4;4;3;4;3;Feminino;Entre 18 e 29 anos;5
+245;Alvalade;5;4;4;4;5;5;2;2;5;5;2;5;5;5;5;Masculino;Entre 40 e 49 anos;5
+246;Parque das Nações;4;1;4;4;3;2;2;4;1;5;3;4;5;2;3;Feminino;Entre 50 e 59 anos;3
+247;Belém;4;3;2;3;3;4;3;1;4;5;4;4;4;3;5;Masculino;Entre 30 e 39 anos;4
+248;Parque das Nações;4;5;2;2;3;4;3;3;3;5;2;5;5;4;5;Masculino;Entre 50 e 59 anos;5
+249;Parque das Nações;4;4;3;3;3;5;4;3;5;5;4;5;5;5;5;Masculino;Entre 50 e 59 anos;5
+250;Alvalade;5;4;4;4;5;5;2;2;5;5;3;5;5;5;5;Masculino;Entre 40 e 49 anos;5
+251;Areeiro;2;2;1;1;1;2;2;1;1;1;2;2;3;2;1;Feminino;Entre 60 anos e 69 anos;2
+252;Belém;2;3;2;2;2;1;2;1;3;4;2;2;5;1;4;Feminino;Entre 60 anos e 69 anos;1
+253;Parque das Nações;2.671607754;1;1;5;1;2;1;1;1;1;1;1;5;2;1;Feminino;Entre 40 e 49 anos;2
+254;Avenidas Novas;3;2;1;2;4;1;1;3;2;3;2;2;5;2;4;Feminino;Entre 40 e 49 anos;4
+255;Belém;1;1;1;1;1;1;2;1;1;1;1;1;1;1;1;Masculino;Entre 18 e 29 anos;1
+256;Belém;3;1;1;2;2;2;1;2;5;5;3;2;4;2;2;Feminino;Entre 40 e 49 anos;3
+257;Alvalade;2;1;1;1;1;2;2;2;1;3.236413043;2;2;1;1;2;Masculino;Entre 30 e 39 anos;1
+258;Alvalade;4;4;3;2;4;1.993166287;2;3;4;5;1;2;2;2;3;Masculino;Entre 40 e 49 anos;5
+259;Parque das Nações;3;3;3;4;2;3;3;2;3;3.236413043;4;4;5;2;4;Feminino;Entre 50 e 59 anos;4
+260;Belém;1;3;1;2;2;3;4;2;3;4;4;4;4;3;3;Feminino;Entre 50 e 59 anos;3
+261;Campolide;4;3;2;2;1;2;1;2;4;3.236413043;3;5;4;3;5;Feminino;Mais de 69 anos;5
+262;Avenidas Novas;2;2;3;2;2;5;3;3;5;3.236413043;2;4;2;3;4;Feminino;Entre 60 anos e 69 anos;4
+263;Belém;2;1;1;1;2;1;1;2;3;3;2;1;2;2;1;Feminino;Mais de 69 anos;2
+264;Belém;1;3;1;2;1;1;3;2;2;2;4;3;3;1;3;Feminino;Entre 50 e 59 anos;4
+265;Alvalade;4;4;3;5;3;3;1;1;4;3;1;4;3;4;4;Masculino;Entre 60 anos e 69 anos;4
+266;Belém;3;3;1;1;2;3;3;3;4;3.236413043;3;4;2;2;1;Masculino;Mais de 69 anos;2
+267;Areeiro;3;3;2;3;1;1;2;1;3;3;3;4;2;2;2;Masculino;Entre 18 e 29 anos;2
+268;Alvalade;3;4;2;2;3;2;1;3;4;4;4;3;4;4;4;Feminino;Entre 30 e 39 anos;3
+269;Belém;2;2;2;2;1;2;3;2;2;5;4;4;3;4;3;Feminino;Entre 40 e 49 anos;3
+270;Areeiro;1;1;1;1;1;1;1;1;1;2;1;2;2;2;1;Feminino;Entre 60 anos e 69 anos;3
+271;Campolide;3;3;2;2;4;2;2;3;4;5;1;4;2;2;5;Masculino;Entre 40 e 49 anos;3
+272;Belém;1;2;1;3;3;1;1;1.924571429;3;5;1;3;4;1;3;Masculino;Entre 40 e 49 anos;1
+273;Areeiro;1;1;1;1;1;1;1;1;2.672768879;3.236413043;1;2.485193622;1;2.408;2.79261025;Feminino;Mais de 69 anos;2.70608496
+274;Areeiro;4;4;3;3;2;2;2;1;1;3;2;4;3;2;4;Feminino;Entre 60 anos e 69 anos;4
+275;Alvalade;2;2;1;1;1;1;1;1;1;3.236413043;2;1;2;1;1;Feminino;Mais de 69 anos;2
+276;Belém;1;2;3;1;2;3;2;3;1;2;2;2;3;2;1;Masculino;Entre 18 e 29 anos;2
+277;Avenidas Novas;1;3;1;1;1;1;1;1;2;3;2;1;3;1;1;Feminino;Entre 40 e 49 anos;1
+278;Areeiro;1;1;1;1;2;2;1;1;2;2;1;1;1;2;1;Feminino;Entre 50 e 59 anos;1
+279;Campolide;1;1;1.760869565;2.151202749;1;1;1;1;1;1;1;1;2.668187001;1;1;Feminino;Entre 60 anos e 69 anos;1
+280;Areeiro;2;2;3;1;1;3;4;3;2;5;5;4;5;5;1;Feminino;Entre 60 anos e 69 anos;5
+281;Avenidas Novas;4;4;1;1;3;1;2;3;4;3.236413043;1;3;5;3;3;Feminino;Entre 60 anos e 69 anos;4
+282;Campo de Ourique;2;2;1;1;1;2;5;2;1;3.236413043;2;1;3;2;5;Masculino;Entre 18 e 29 anos;3
+283;Areeiro;3;3;1;1;1;2;1;1;3;3;3;1;1;1;1;Masculino;Entre 60 anos e 69 anos;2
+284;Areeiro;3;3;3;5;2;3;3;3;4;3;3;3;3;4;5;Masculino;Entre 18 e 29 anos;4
+285;Alvalade;4;2;2;3;3;3;2;3;4;4;2;4;4;3;3;Prefiro não dizer;Entre 18 e 29 anos;4
+286;Alvalade;4;4;3;3;2;2;3;2;3;3.236413043;3;3;4;3;2.79261025;Masculino;Mais de 69 anos;4
+287;Santa Maria Maior;4;3;1;5;3;4;1;2;4;3;1;3;2;3;2;Masculino;Entre 40 e 49 anos;3
+288;Santa Clara;4;4;1;5;3;4;1;1;4;5;1;2;3;1;5;Masculino;Entre 50 e 59 anos;2
+289;Areeiro;1;2;2;2;1;2;1;2;2;4;3;4;3;3;2;Masculino;Mais de 69 anos;2
+290;Arroios;3;4;3;4;2;3;4;3;5;3;2;5;4;4;5;Masculino;Entre 30 e 39 anos;4
+291;São Domingos de Benfica;3;3;3;5;4;4;3;3;4;5;3;5;3;3;5;Masculino;Entre 40 e 49 anos;2
+292;Areeiro;5;5;1;5;5;3;1;1;4;5;1;1;4;4;5;Masculino;Entre 50 e 59 anos;1
+293;Campolide;2;3;1;2;2;1;1;1;3;3;1;3;2;2;1;Feminino;Entre 30 e 39 anos;3
+294;Alvalade;3;4;3;4;4;4;1;1;5;5;2;4;4;4;5;Masculino;Entre 30 e 39 anos;4
+295;Avenidas Novas;1;1;1;1;1;1;1;2;1;3;1;2;1;1;2;Feminino;Entre 40 e 49 anos;1
+296;Avenidas Novas;2;1;3;1;1;1;1;3;2;3.236413043;1;4;3;3;4;Feminino;Entre 60 anos e 69 anos;4
+297;Belém;1;2;1;3;1;1;1;1;1;2;1;1;1;1;3;Masculino;Entre 30 e 39 anos;1
+298;Campolide;2;3;2;1;2;1;1;2;3;3;2;2;2;2;3;Masculino;Mais de 69 anos;1
+299;Belém;4;3;1;5;4;4;1;1;4;3;3;3;3;3;5;Masculino;Entre 40 e 49 anos;2
+300;Alvalade;5;5;4;5;4;5;1;1;5;3;1;1;3;3;5;Feminino;Entre 50 e 59 anos;3
+301;Areeiro;3;2;3;3;1;3;2;1;4;4;3;2;4;4;2;Masculino;Entre 40 e 49 anos;3
+302;Alvalade;2;1;1;1;1;1;2;2;2;2;1;2;2;1;2.79261025;Feminino;Entre 50 e 59 anos;2
+303;Avenidas Novas;4;4;3;3;4;5;3;2;4;3;3;3;3;3;3;Masculino;Entre 30 e 39 anos;4
+304;Avenidas Novas;3;4;1;5;4;4;3;3;5;3.236413043;3;5;4;4;5;Masculino;Entre 18 e 29 anos;4
+305;Areeiro;1;1;1;1;2;2;2;2;2;2;2;1;2;2;1;Feminino;Entre 40 e 49 anos;1
+306;Avenidas Novas;4;3;1;5;2;3;1;3;5;5;3;1;1;4;5;Feminino;Entre 30 e 39 anos;3
+307;Arroios;1;1;1.760869565;1;1;1;1;1;1;3.236413043;1;1;1;1;2.79261025;Feminino;Entre 60 anos e 69 anos;1
+308;Alvalade;4;3;3;2;2;3;3;3;4;5;3;3;3;3;3;Feminino;Entre 40 e 49 anos;3
+309;Alvalade;3;3;3;3;3;3;1;1;3;4;1;3;3;3;3;Feminino;Entre 50 e 59 anos;3
+310;Santo António;4;3;2;5;5;4;1;2;4;3;3;4;4;4;5;Masculino;Entre 50 e 59 anos;4
+311;Santo António;2;3;1;5;2;2;1;1;3;3;1;2;1;1;2;Masculino;Entre 40 e 49 anos;2
+312;Santa Maria Maior;4;2;1;5;4;4;1;1;4;5;1;5;2;4;4;Masculino;Entre 40 e 49 anos;4
+313;Arroios;1;3;1;1;4;4;2;1;4;3;2;4;2;3;4;Masculino;Entre 18 e 29 anos;4
+314;Marvila;3;4;3;4;2;3;1;1;3;3;2;4;5;5;5;Masculino;Entre 40 e 49 anos;2
+315;Benfica;2;1;1;1;1;1;1;2;1;2;1;1;2;1;2;Feminino;Entre 40 e 49 anos;2
+316;Alvalade;4;5;1;1;1;1;1;1;2;3;4;4;3;1;4;Feminino;Entre 50 e 59 anos;4
+317;Avenidas Novas;3;3;1;2;2;2;2;2;3;3;3;4;3;3;3;Feminino;Entre 50 e 59 anos;4
+318;São Vicente;3;1;1;2;2;3;4;2;3;3;3;1;3;3;3;Feminino;Entre 40 e 49 anos;2
+319;Santa Maria Maior;1;1;1;1;1;1;2;1;1;1;2;2;1;1;2;Masculino;Entre 50 e 59 anos;1
+320;Penha de França;1;1;1;1;2;2;1;1;1;3.236413043;1;3;1;1;5;Feminino;Entre 18 e 29 anos;4
+321;Arroios;4;2;2;4;4;4;4;5;3;4;2;3;2;3;5;Feminino;Entre 18 e 29 anos;4
+322;Areeiro;1;4;1;1;1;1;3;1;4;5;1;1;3;1;5;Masculino;Entre 40 e 49 anos;2
+323;Lumiar;3;2;1;1;3;2;4;2;3;3.236413043;2;2;4;2;1;Feminino;Entre 50 e 59 anos;1
+324;Belém;3;3;1;3;1;1;1;3;2;4;3;2;4;2;2.79261025;Feminino;Entre 50 e 59 anos;2
+325;Alvalade;5;4;5;5;5;1.993166287;3;3;5;5;3;5;5;5;5;Masculino;Entre 40 e 49 anos;5
+326;Arroios;4;2;2;2;3;3;1;1;3;2;2;4;1;1;5;Masculino;Entre 40 e 49 anos;4
+327;Arroios;4;4;3;4;5;4;4;3;2;3.236413043;3;3;3;3;5;Masculino;Entre 30 e 39 anos;4
+328;São Domingos de Benfica;4;2;1;2;1;1;1;1;4;5;3;2;5;5;2;Feminino;Entre 40 e 49 anos;4
+329;Alvalade;3;2;1;1;1;1;1;1;3;5;2;3;4;2;3;Feminino;Entre 60 anos e 69 anos;3
+330;Penha de França;2;3;1;1;4;1;2;3;3;3;2;2;1;1;3;Feminino;Entre 30 e 39 anos;2
+331;Arroios;4;3;1;3;3;1;4;5;4;4;1;1;1;1;5;Masculino;Entre 40 e 49 anos;1
+332;Benfica;3;3;1;4;2;3;1;1;3;5;1;3;3;5;2;Masculino;Entre 40 e 49 anos;3
+333;Belém;1;2;2;1;2;1;1;1;1;3.236413043;1;2;2;1;1;Feminino;Entre 50 e 59 anos;2
+334;Alvalade;2;2;2;2;3;3;3;2;3;3.236413043;3;3;2;2;2.79261025;Feminino;Mais de 69 anos;3
+335;Alvalade;3;2;1;1;3;4;4;3;3;3;2;3;4;4;5;Feminino;Entre 30 e 39 anos;4
+336;Areeiro;2;3;1;2;2;3;2;2;1;1;1;1;2;2;3;Masculino;Entre 40 e 49 anos;2
+337;Santo António;2;2;4;5;5;3;2;5;1;3;1;1;1;3;5;Feminino;Entre 30 e 39 anos;3
+338;Areeiro;2;3;1;1;1;1;2.105922551;3;2;3;2;2;3;2;1;Feminino;Entre 30 e 39 anos;2
+339;Benfica;3;3;1;1;1;1;3;1;3;3;3;1;3;2;1;Feminino;Entre 50 e 59 anos;1
+340;Arroios;3;2;2;1;2;2;2;3;3;5;2;3;1;2;3;Feminino;Entre 50 e 59 anos;3
+341;Alvalade;4;3;2;1;2;4;2;3;4;5;2;4;4;3;1;Feminino;Entre 40 e 49 anos;3
+342;Campo de Ourique;3;1;3;2;2;3;1;3;3;4;3;3;1;2;1;Masculino;Entre 60 anos e 69 anos;2
+343;Belém;2;2;1;2;2;2;2;1;2;3.236413043;2;2;3;2;2;Feminino;Entre 50 e 59 anos;2
+344;Parque das Nações;4;4;4;4;3;4;4;3;4;4;3;5;5;5;5;Masculino;Entre 40 e 49 anos;5
+345;Avenidas Novas;3;3;1;1;1;1;2;1;4;4;3;4;3;1;4;Masculino;Entre 40 e 49 anos;3
+346;Belém;2;5;1;1;1;1;2;1;2;5;2;1;3;3;1;Masculino;Entre 60 anos e 69 anos;4
+347;Avenidas Novas;1;2;1;1;1;1;2;2;2;2;2;2;1;1;1;Feminino;Entre 30 e 39 anos;1
+348;Estrela;4;4;3;3;4;3;3;4;4;4;2;3;3;4;4;Feminino;Entre 18 e 29 anos;4
+349;Penha de França;1;1;1;2;2;2;2;2;2;2;1;1;1;1;2;Feminino;Entre 30 e 39 anos;2
+350;Belém;1;2;1;1;1;1;1;1;1;2;1;1;1;1;2;Feminino;Entre 40 e 49 anos;2
+351;Belém;2;2;1;1;1;2;2;2;2;3;2;2;2;2;2;Feminino;Entre 30 e 39 anos;2
+352;Areeiro;3;3;2;1;1;2;4;3;3;3;3;4;3;4;5;Feminino;Entre 30 e 39 anos;4
+353;Avenidas Novas;3;2;3;3;1;1;2;1;2;3.236413043;2;1;3;2;3;Masculino;Entre 60 anos e 69 anos;2
+354;Penha de França;2;3;1;1;1;1;2;1;1;3;3;3;4;4;2;Feminino;Entre 50 e 59 anos;3
+355;Avenidas Novas;3;2.587628866;1;3;2;3;2;2;3;3.236413043;2;3;3;3;3;Feminino;Entre 40 e 49 anos;3
+356;Alvalade;2;1;2;1;1;1;1;2;2;2;1;2;1;2;2;Feminino;Entre 40 e 49 anos;1
+357;Alvalade;3;3;2;1;2;1;4;4;3;4;3;1;4;4;2;Feminino;Entre 50 e 59 anos;4
+358;Alvalade;1;3;3;1;2;3;2;2;3;3;3;4;3;3;3;Feminino;Entre 30 e 39 anos;3
+359;Alvalade;3;2;1;1;2;1;2;3;2;3;3;4;4;3;3;Feminino;Entre 60 anos e 69 anos;3
+360;Belém;1;1;1;1;1;1;4;3;1;1;3;1;4;1;1;Feminino;Entre 30 e 39 anos;1
+361;Alvalade;3;3;2;2;2;3;3;3;4;3;3;3;4;4;3;Feminino;Entre 50 e 59 anos;5
+362;Avenidas Novas;3;2;3;3;2;2;3;2;3;3;3;3;3;2;3;Masculino;Entre 50 e 59 anos;3
+363;Santa Maria Maior;1;1;1;1;2;1;2;1;1;2;1;1;1;1;3;Masculino;Entre 50 e 59 anos;1
+364;Avenidas Novas;4;4;3;4;3;4;3;3;5;3;2;5;5;5;5;Masculino;Entre 60 anos e 69 anos;4
+365;Penha de França;3;3;1;3;2;2;2;2;2;2;1;2;2;2;3;Masculino;Entre 30 e 39 anos;2
+366;São Vicente;1;1;1;2;1;1;1;1;1;1;1;1;1;1;1;Masculino;Entre 40 e 49 anos;1
+367;Areeiro;5;3;2;5;4;4;1;1;4;4;1;4;4;4;5;Masculino;Entre 40 e 49 anos;4
+368;Penha de França;3;2;1;3;4;3;2;2;5;3;2;3;2;2;5;Feminino;Entre 60 anos e 69 anos;3
+369;Lumiar;5;5;1;5;4;3;2;2;3;5;1;4;2;4;4;Masculino;Entre 30 e 39 anos;4
+370;Penha de França;2;3;1;2;3;1;3;1;2;3;2;3;1;2;3;Masculino;Entre 30 e 39 anos;2
+371;Arroios;4;3;1;5;4;3;1;1;2;1;2;3;3;3;5;Masculino;Entre 18 e 29 anos;4
+372;Lumiar;1;1;1;3;2;1;1;1;1;1;1;1;1;1;3;Feminino;Entre 30 e 39 anos;1
+373;Lumiar;4;4;3;3;2;1;1;2;5;5;3;4;2;1;5;Feminino;Entre 50 e 59 anos;2
+374;Arroios;5;5;3;5;2;3;3;3;3;3;3;4;4;4;5;Feminino;Entre 18 e 29 anos;4
+375;Alvalade;1;1;1;1;1;1;5;1;1;5;5;1;5;1;1;Masculino;Entre 40 e 49 anos;1
+376;Benfica;5;4;2;5;3;3;1;2;4;4;2;3;3;4;5;Masculino;Entre 30 e 39 anos;4
+377;Benfica;1;1;1;1;1;1;1;1;1;2;2;3;2;2;2;Masculino;Entre 50 e 59 anos;2
+378;Avenidas Novas;2;3;1.760869565;1;1;1;1;2;2;3.236413043;2;2;2;1;2.79261025;Feminino;Entre 60 anos e 69 anos;3
+379;Carnide;3;4;4;5;5;5;2;3;5;4;3;5;5;5;5;Feminino;Entre 50 e 59 anos;5
+380;Estrela;3;4;1;2;3;1;1;1;3;4;3;2;2;2;3;Feminino;Entre 60 anos e 69 anos;3
+381;Areeiro;2;1;2;1;2;2;4;1;2;5;4;3;5;3;1;Masculino;Entre 30 e 39 anos;3
+382;Benfica;4;4;2;5;5;3;1;1;3;3;2;5;4;3;5;Masculino;Entre 40 e 49 anos;5
+383;Avenidas Novas;1;1;2;1;1;1;2;1;1;2;2;2;2;1;1;Masculino;Entre 50 e 59 anos;2
+384;Alcântara;2;2;3;3;3;2;2;3;2;2;2;2;2;2;1;Masculino;Entre 40 e 49 anos;2
+385;Arroios;3;2;3;1;1;2;2;1;2;3;2;2;1;2;4;Masculino;Entre 30 e 39 anos;4
+386;Olivais;2;2;1;2;2;2;2;3;2;4;2;2;3;3;5;Feminino;Entre 50 e 59 anos;3
+387;Campolide;4;3;1;4;3;3;1;1;4;5;1;3;4;3;5;Masculino;Entre 40 e 49 anos;4
+388;Lumiar;3;4;2;3;3;1;4;4;4;5;3;5;4;4;5;Feminino;Entre 40 e 49 anos;4
+389;Penha de França;1;1;1;1;1;1;1;2;1;2;1;1;1;1;2.79261025;Feminino;Entre 40 e 49 anos;1
+390;Arroios;5;4;3;5;3;2;4;3;4;5;2;2;3;3;5;Masculino;Entre 30 e 39 anos;3
+391;Estrela;1;2;1;1;1;2;1;1;1;2;1;1;2;1;2;Feminino;Entre 60 anos e 69 anos;1
+392;Misericórdia;3;3;1;2;1;1;1;1;3;5;1;2;2;1;2;Masculino;Entre 40 e 49 anos;2
+393;São Vicente;1;2;1;1;1;1;2;1;2;4;2;1;1;1;5;Masculino;Entre 40 e 49 anos;1
+394;Olivais;4;1;2;4;3;2;1;1;4;4;1;3;1;1;5;Masculino;Entre 30 e 39 anos;3
+395;Benfica;3;2;2;5;5;3;3;5;5;5;4;2;2;2;1;Masculino;Entre 50 e 59 anos;3
+396;Estrela;3;4;2;1;2;3;2;2;2;4;2;4;2;3;3;Masculino;Entre 60 anos e 69 anos;3
+397;Penha de França;3;3;1;2;2;1;3;2;4;2;3;2;1;1;3;Feminino;Entre 40 e 49 anos;2
+398;Penha de França;1;3;3;1;1;1;2;3;2;5;3;2;3;2;1;Masculino;Entre 50 e 59 anos;2
+399;Penha de França;1;1;1;1;1;1;1;1;2;3.236413043;1;1;1;1;2;Feminino;Entre 50 e 59 anos;1
+400;Penha de França;3;2;1;3;3;3;4;2;2;3;4;3;3;4;2;Masculino;Entre 30 e 39 anos;3
+401;Penha de França;1;1;1;1;1;2;2;1;2;2;1;1;2;1;1;Feminino;Entre 40 e 49 anos;2
+402;Arroios;4;4;3;4;3;4;3;3;3;3;1;4;4;4;4;Prefiro não dizer;Entre 40 e 49 anos;4
+403;Areeiro;5;5;1;4;2;3;5;3;5;3.236413043;3;4;4;5;5;Feminino;Entre 18 e 29 anos;2
+404;São Domingos de Benfica;2;2;1;3;2;2;1;1;2;2;1;2;2;2;3;Masculino;Entre 50 e 59 anos;2
+405;Carnide;5;5;3;5;4;3;2;1;4;5;1;5;4;4;5;Masculino;Entre 18 e 29 anos;4
+406;Ajuda;1;2;2;5;1;2;1;1;4;4;3;2;3;2;5;Feminino;Entre 30 e 39 anos;3
+407;Santo António;4;5;1;2.151202749;3;2;2;2;4;3.236413043;3;5;4;4;5;Masculino;Entre 30 e 39 anos;5
+408;Alcântara;4;4;2;4;3;3;1;1;2.672768879;3.236413043;1;3;1;1;5;Feminino;Entre 30 e 39 anos;3
+409;Areeiro;3;1;2;2;2;2;3;2;3;3;3;2;2;2;3;Masculino;Mais de 69 anos;3
+410;Estrela;3;2;1;1;1;1;4;1;2;4;4;2;2;1;5;Feminino;Entre 18 e 29 anos;4
+411;Alcântara;3;3;2;5;4;2;1;2;3;3.236413043;2;4;5;3;3;Feminino;Entre 50 e 59 anos;4
+412;Parque das Nações;1;1;1;1;3;1;1;1;2;4;2;1;4;4;4;Masculino;Entre 40 e 49 anos;3
+413;São Vicente;4;4;1;3;1;1;1;3;2;5;3;4;3;3;3;Feminino;Entre 40 e 49 anos;3
+414;São Domingos de Benfica;2;2;2;1;2;2;2;3;3;3;2;3;2;2;1;Feminino;Entre 30 e 39 anos;4
+415;São Domingos de Benfica;4;3;2;5;4;4;5;5;5;3;1;4;2;3;5;Masculino;Entre 18 e 29 anos;4
+416;;2;2;1;3;2;1;2;2;2;3.236413043;1;1;2;1;2.79261025;Feminino;Entre 60 anos e 69 anos;3
+417;Avenidas Novas;4;5;3;4;2;3;3;3;4;5;2;4;4;4;5;Masculino;Entre 40 e 49 anos;3
+418;Areeiro;3;3;5;2;2;4;1;1;3;3;1;4;4;4;2;Masculino;Entre 50 e 59 anos;4
+419;Alvalade;1;1;1;1;1;3;3;1;3;3;3;3;2;1;3;Feminino;Entre 30 e 39 anos;3
+420;Campolide;4;5;2;4;3;4;2;3;4;4;1;4;4;4;5;Prefiro não dizer;Entre 30 e 39 anos;5
+421;Belém;1;2;1;2;3;3;1;2;3;5;3;3;5;1;3;Masculino;Entre 40 e 49 anos;3
+422;Penha de França;4;5;1;3;3;2;1;2;4;3.236413043;1;3;3;3;5;Feminino;Entre 30 e 39 anos;4
+423;Parque das Nações;3;3;2;4;2;4;4;3;3;4;3;3;5;4;4;Masculino;Entre 18 e 29 anos;4
+424;Alvalade;3;4;2;5;3;3;1;2;5;5;1;4;5;3;5;Masculino;Entre 40 e 49 anos;4
+425;Alvalade;2;2;2;1;1;1;2;1;2;3;2;2;2;2;2;Masculino;Entre 50 e 59 anos;2
+426;Alvalade;4;3;2;1;2;4;4;1;4;4;2;3;5;5;5;Masculino;Entre 50 e 59 anos;4
+427;Estrela;2;1;1;2;2;2;1;1;2;3.236413043;1;3;1;1;3;Feminino;Entre 40 e 49 anos;3
+428;Misericórdia;3;3;1;4;1;2;2;1;3;4;1;1;1;1;5;Masculino;Entre 50 e 59 anos;2
+429;Santa Maria Maior;2;2;1;1;2;1;1;2;1;1;1;1;1;2;2;Masculino;Entre 50 e 59 anos;1
+430;Carnide;4;3;2;1;2;3;3;2;4;4;4;3;3;4;3;Feminino;Entre 18 e 29 anos;3
+431;Alvalade;2;1;1;1;2;1;1;2;2;3;2;2;2;2;2;Masculino;Entre 40 e 49 anos;2
+432;Penha de França;2;3;1;2;1;1;2;2;2;2;1;1;1;1;2;Masculino;Entre 30 e 39 anos;2
+433;Alvalade;4;3;3;3;4;4;3;3;4;3;3;3;3;3;3;Feminino;Entre 30 e 39 anos;4
+434;Alvalade;2;2;1;1;1;2;1;1;3;3;1;2;2;3;2.79261025;Feminino;Entre 40 e 49 anos;2
+435;Belém;4;4;2;2;3;4;4;3;2;3;3;3;4;4;4;Feminino;Entre 60 anos e 69 anos;3
+436;Alvalade;2;2.587628866;1;1;1;1;1;4;3;3;2;2;2;1;1;Feminino;Entre 60 anos e 69 anos;2
+437;Alvalade;2;2;1;1;1;2;2;1;2;3.236413043;2;1;2;2;2.79261025;Masculino;Entre 60 anos e 69 anos;1
+438;Areeiro;3;1;2;4;4;4;4;3;3;4;4;4;2;3;4;Feminino;Entre 40 e 49 anos;4
+439;Areeiro;2;3;1;1;1;2;3;2;4;3.236413043;3;4;3;3;2.79261025;Feminino;Mais de 69 anos;4
+440;São Vicente;4;4;3;2;2;2;1;1;2;3.236413043;2;2;3;1;3;Feminino;Mais de 69 anos;2
+441;Areeiro;4;4;2;2;2;2;1;2;3;3.236413043;2;3;3;3;3;Feminino;Entre 50 e 59 anos;3
+442;Alvalade;1;1;1;1;1;1;2;1;3;4;2;1;1;1;1;Feminino;Entre 50 e 59 anos;3
+443;Arroios;2;4;1;4;1;1;2;3;4;4;2;3;4;4;5;Feminino;Entre 30 e 39 anos;3
+444;Penha de França;1;1;2;1;2;2;2;2;2;2;2;2;2;1;1;Masculino;Entre 50 e 59 anos;1
+445;Alvalade;4;4;2;1;1;2;2;4;4;5;3;4;4;4;5;Feminino;Entre 40 e 49 anos;4
+446;Areeiro;4;4;1;1;2;2;2;2;3;3.236413043;2;3;2;3;5;Masculino;Entre 30 e 39 anos;3
+447;Alvalade;4;2;1;5;4;3;1;3;5;3;1;3;3;2;5;Masculino;Entre 40 e 49 anos;4
+448;Campo de Ourique;2;2;1.760869565;2;2;2;1;2;2;3;2;2;2;2;3;Feminino;Entre 40 e 49 anos;3
+449;Campo de Ourique;5;5;5;5;5;5;5;5;5;5;5;5;5;5;5;Masculino;Entre 30 e 39 anos;5
+450;Areeiro;2;3;4;2;2;2;3;2;4;3.236413043;4;4;4;3;3;Feminino;Entre 50 e 59 anos;4
+451;Avenidas Novas;2;3;2;2;3;3;4;4;2;4;3;4;2;3;3;Feminino;Entre 50 e 59 anos;3
+452;Avenidas Novas;2;1;1;1;1;1;2;2;3;1;2;2;2;1;1;Feminino;Entre 50 e 59 anos;1
+453;Avenidas Novas;4;4;4;2;3;3;2;2;3;3;3;3;3;3;4;Masculino;Entre 30 e 39 anos;4
+454;Arroios;1;1;1;1;1;1;1;1;3;3.236413043;1;1;1;1;1;Masculino;Entre 60 anos e 69 anos;1
+455;Areeiro;2;2;1;2;1;2;1;1;1;2;1;2;1;1;3;Masculino;Entre 40 e 49 anos;3
+456;Ajuda;2;2;1;2;2;2;2;2;2;3.236413043;2;3;2;2;2;Feminino;Entre 50 e 59 anos;2
+457;Estrela;3;3;3;2;2;2;1;3;3;3.236413043;3;2;2;3;2.79261025;Masculino;Mais de 69 anos;3
+458;Santo António;3;3;1;1;2;1;2;2;3;3.236413043;2;2;3;2;3;Feminino;Entre 60 anos e 69 anos;3
+459;Avenidas Novas;4;3;3;2;2;2;2;3;4;3;3;2;3;3;2;Masculino;Entre 60 anos e 69 anos;3
+460;Olivais;3;2;1;1;1;1;2;1;2;1;1;2;3;2;3;Masculino;Entre 40 e 49 anos;3
+461;Areeiro;4;3;4;3;3;4;2;2;4;4;2;3;4;3;3;Masculino;Entre 50 e 59 anos;3
+462;Areeiro;1;1;1;1;1;1;1;1;1;1;2;1;2;1;1;Feminino;Entre 60 anos e 69 anos;1
+463;Santo António;4;2;1;3;2;1;1;2;2;3.236413043;4;2;1;2;2;Masculino;Entre 60 anos e 69 anos;2
+464;Areeiro;2;5;1;2;1;1;1;1;1;1;4;2;1;1;5;Masculino;Entre 30 e 39 anos;2
+465;Alcântara;2;3;1;1;3;3;3;1;1;3;3;2;2;2;1;Masculino;Entre 18 e 29 anos;2
+466;São Domingos de Benfica;4;3;2;4;3;1;1;1;5;5;2;5;1;1;3;Masculino;Entre 40 e 49 anos;3
+467;Misericórdia;1;1;2;2;1;1;1;1;1;5;1;1;1;1;1;Feminino;Entre 40 e 49 anos;1
+468;São Vicente;2.671607754;2.587628866;1.760869565;2.151202749;2.06833713;1.993166287;2.105922551;1.924571429;2.672768879;3.236413043;2.232265446;2.485193622;2.668187001;2.408;2.79261025;Prefiro não dizer;;2.70608496
+469;Arroios;3;3;1;2.151202749;4;2;1;1;3;2;1;3;2;2;4;Masculino;Entre 40 e 49 anos;3
+470;Arroios;1;1;1;1;1;2;1;3;3;4;2;2;1;1;1;Feminino;Entre 50 e 59 anos;2
+471;Olivais;4;3;1;1;2;1;1;1;3;4;2;4;5;5;5;Feminino;Entre 60 anos e 69 anos;4
+472;Avenidas Novas;5;3;1;5;2;1;2;1;5;4;3;1;3;1;5;Masculino;Entre 40 e 49 anos;2
+473;Estrela;2;1;1;2;1;1;2;2;1;1;1;1;2;1;2;Feminino;Entre 40 e 49 anos;1
+474;Benfica;4;4;2;3;2;1;3;3;4;3;2;2;3;2;3;Masculino;Entre 50 e 59 anos;3
+475;Benfica;2.671607754;2.587628866;1;1;1;1;2.105922551;1.924571429;2.672768879;3.236413043;2.232265446;2.485193622;2.668187001;2.408;2.79261025;Feminino;Entre 60 anos e 69 anos;2.70608496
+476;Benfica;5;5;5;5;5;5;5;5;2;5;3;4;5;5;5;Feminino;Entre 18 e 29 anos;5
+477;Misericórdia;1;4;1;5;1;1;3;1;3;3;1;2;1;1;1;Masculino;Entre 18 e 29 anos;1
+478;Alcântara;1;1;2;1;2;4;2;3;2.672768879;2;3;3;2;3;3;Masculino;Entre 40 e 49 anos;3
+479;Arroios;1;2;1;2;1;1;1;1;1;2;1;1;1;1;1;Feminino;Entre 30 e 39 anos;1
+480;Benfica;1;1;1;1;1;1;2;1;2;2;1;1;2;1;1;Masculino;Entre 40 e 49 anos;2
+481;Alvalade;2;2;1;1;1;1;2;1;3;3;1;3;3;1;5;Feminino;Entre 60 anos e 69 anos;3
+482;Marvila;1;1;1;2;1;1;1;1;1;3;2;2;2;1;1;Masculino;Entre 50 e 59 anos;2
+483;Alvalade;1;1;1;1;2;1;2;1;1;2;1;1;2;1;2;Masculino;Entre 60 anos e 69 anos;1
+484;Alvalade;3;3;2;3;2;1;2;1;5;5;2;1;4;2;4;Feminino;Entre 40 e 49 anos;2
+485;Marvila;1;1;1;1;1;1;1;2;2;3.236413043;1;1;2;1;1;Feminino;Entre 40 e 49 anos;2
+486;São Vicente;1;2;1;1;1;1;1;2;1;2;1;1;1;1;1;Feminino;Entre 40 e 49 anos;1
+487;Benfica;1;1;1;1;1;1;1;1;1;2;1;1;2;1;1;Masculino;Entre 40 e 49 anos;3
+488;Avenidas Novas;4;2;4;4;2;2;3;1;4;3;4;1;4;2;4;Masculino;Entre 50 e 59 anos;4
+489;Arroios;4;2;1;4;2;1;1;2;4;4;1;1;1;1;2;Masculino;Entre 40 e 49 anos;2
+490;Alvalade;3;2;1;2;2;1;3;3;3;3;2;2;1;1;3;Feminino;Entre 18 e 29 anos;3
+491;Campolide;1;1;1;1;1;1;1;1;1;2;1;1;1;1;2.79261025;Feminino;Mais de 69 anos;1
+492;Arroios;2;2;1;1;1;1;1;1;2;3.236413043;2;1;3;1;1;Feminino;Mais de 69 anos;2
+493;Arroios;2;1;1;5;3;1;1;1;2;3;1;3;1;1;1;Masculino;Entre 30 e 39 anos;1
+494;Alcântara;2;2;2;2;2;1;1;1;3;4;2;2;5;4;5;Feminino;Entre 40 e 49 anos;5
+495;Arroios;1;1;3;2;1;1;2;1;1;2;1;1;1;1;1;Masculino;Entre 40 e 49 anos;1
+496;Benfica;3;5;5;3;3;1;4;3;4;4;4;2;3;3;5;Masculino;Mais de 69 anos;4
+497;Arroios;3;3;1;4;3;1;2;3;4;3.236413043;3;1;1;2;5;Feminino;Entre 30 e 39 anos;3
+498;Alcântara;1;1;1;1;1;1;1;1;1;1;1;2;1;1;1;Masculino;Entre 40 e 49 anos;3
+499;Areeiro;2;3;1;2;1;1;3;2;1;2;3;1;2;1;1;Masculino;Entre 18 e 29 anos;3
+500;Alvalade;1;1;1;5;1;1;1;1;1;1;1;3;1;1;5;Masculino;Entre 40 e 49 anos;3
+501;Estrela;3;3;1;1;1;2;1;1;1;3;3;2;3;3;3;Masculino;Mais de 69 anos;2
+502;Ajuda;1;1;1;1;1;5;1;5;5;5;3;5;3;5;1;Masculino;Entre 50 e 59 anos;5
+503;Arroios;1;2;1;1;1;1;1;2;1;1;2;1;2;1;2;Masculino;Entre 40 e 49 anos;1
+504;Benfica;1;1;1;1;1;1;2;1;1;3.236413043;1;2;2;1;2.79261025;Masculino;Entre 60 anos e 69 anos;2
+505;Ajuda;3;3;1;2;2;1;1;1;1;3;3;3;1;1;1;Feminino;Entre 40 e 49 anos;4
+506;Ajuda;3;2;2;1;1;1;3;1;1;4;3;5;4;5;4;Masculino;Entre 40 e 49 anos;5
+507;Ajuda;1;2;1;1;1;1;2;1;1;2;1;2;2;2;1;Feminino;Entre 50 e 59 anos;2
+508;Ajuda;2;1;1;1;2;1;2;1;1;2;1;1;1;1;2;Feminino;Entre 40 e 49 anos;2
+509;Belém;2;3;3;2;3;2;3;3;2;3;2;2;3;2;2;Feminino;Entre 18 e 29 anos;3
+510;Ajuda;3;3;3;3;3;3;3;3;3;3;3;3;3;3;3;Masculino;Entre 18 e 29 anos;3
+511;Ajuda;1;1;1;1;1;1;3;1;2;3;2;2;2;1;1;Feminino;Entre 40 e 49 anos;3
+512;Arroios;3;3;1;2;2;1;1;1;2;3.236413043;1;2;1;1;2;Feminino;Mais de 69 anos;2
+513;Lumiar;2;1;1;1;1;1;1;1;2;5;1;1;2;1;5;Masculino;Mais de 69 anos;2
+514;Benfica;1;2;1;1;1;1;1;1;1;2;1;1;2;1;2;Feminino;Entre 40 e 49 anos;2
+515;Arroios;2;1;1;2;1;1;1;1;1;2;1;1;1;1;2;Feminino;Entre 30 e 39 anos;1
+516;Ajuda;3;3;3;3;4;5;4;4;4;4;4;5;4;5;3;Masculino;Entre 40 e 49 anos;5
+517;Santo António;2;2;1;2;2;1;1;1;2;2;2;1;2;2;1;Feminino;Mais de 69 anos;1
+518;Ajuda;4;4;2;2;2;2;2;2;3;3.236413043;2;3;2;2;2.79261025;Masculino;Mais de 69 anos;3
+519;Arroios;2;4;1;3;2;1;4;2;3;3;1;2;1;2;2;Masculino;Entre 40 e 49 anos;3
+520;Santa Maria Maior;5;4;4;3;2;2;2;1;3;4;3;4;3;4;4;Masculino;Entre 30 e 39 anos;3
+521;Ajuda;2;2;2;2;2;2;2;2;2;2;2;2;2;2;2;Masculino;Entre 40 e 49 anos;1
+522;Alcântara;2;2;1;1;2;2;2;2;2;3;2;2;2;2;1;Masculino;Entre 30 e 39 anos;2
+523;Ajuda;1;4;2;2;1;2;3;4;4;4;1;3;3;2;3;Feminino;Entre 40 e 49 anos;4
+524;Arroios;4;3;1;3;1;2;4;3;5;5;3;3;1;1;1;Masculino;Entre 30 e 39 anos;4
+525;Estrela;2;2;1;1;1;1;2;1;2;3;1;2;2;1;1;Feminino;Entre 40 e 49 anos;2
+526;Alcântara;2;2;2;2;4;4;4;2;3;3;3;3;5;5;5;Masculino;Entre 18 e 29 anos;5
+527;Lumiar;4;2;1;4;3;1;2;3;2;5;2;1;4;1;4;Masculino;Entre 18 e 29 anos;1
+528;Campo de Ourique;3;1;1;3;3;2;3;3;3;3.236413043;3;4;2;4;2;Masculino;Entre 18 e 29 anos;4
+529;Benfica;2;2;2;2;2;1;1;1;3;3;2;3;4;4;2;Masculino;Entre 50 e 59 anos;5
+530;Alcântara;3;3;1;1;1;1;3;3;3;2;3;5;3;4;4;Feminino;Entre 30 e 39 anos;5
+531;Alcântara;1;2;1;2.151202749;1;1;1;1;1;1;1;2;2;2;1;Feminino;Entre 60 anos e 69 anos;2
+532;Arroios;2;2;1;1;1;1;1;1;2;3.236413043;1;1;2;2;2;Feminino;Entre 60 anos e 69 anos;2
+533;São Domingos de Benfica;1;1;1;1;1;1;1;1;1;2;1;1;2;2;2;Feminino;Entre 60 anos e 69 anos;1
+534;Alcântara;2;2;2;1;1;1;1;1;2;2;1;1;3;2.408;2;Feminino;Entre 60 anos e 69 anos;2
+535;Alcântara;3;2;1;1;2;2;1;2;4;3;3;3;3;3;4;Feminino;Entre 30 e 39 anos;3
+536;Alcântara;3;2;3;1;1;1;3;3;2;5;3;1;1;3;3;Masculino;Entre 40 e 49 anos;2
+537;Belém;2;3;1;1;1;1;2;1;1;2;2;1;2;1;1;Masculino;Entre 60 anos e 69 anos;2
+538;Ajuda;3;3;1;1;1;3;1;1;2;4;3;4;2;3;1;Masculino;Entre 30 e 39 anos;4
+539;Ajuda;1;1;1;1;1;2;1;2;3;3;1;1;1;1;1;Feminino;Entre 40 e 49 anos;3
+540;Alvalade;3;3;3;1;3;4;5;3;4;3;3;4;1;3;3;Feminino;Entre 30 e 39 anos;4
+541;Lumiar;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;Masculino;Entre 30 e 39 anos;1
+542;Arroios;3;1;1;2.151202749;2.06833713;1;1;5;1;3;1;2;1;1;1;Masculino;Entre 40 e 49 anos;1
+543;Campo de Ourique;4;3;3;3;3;2;2;2;3;3;3;3;2;3;3;Masculino;Entre 40 e 49 anos;3
+544;Olivais;3;2;1;1;4;1;1;1;3;5;2;1;4;2;3;Masculino;Entre 50 e 59 anos;3
+545;Arroios;2;3;1;1;2;1;2;4;3;3;1;2;3;3;5;Feminino;Entre 40 e 49 anos;2
+546;Arroios;2;1;1;2;1;1;2.105922551;1;2;2;1;1;3;1;3;Masculino;Mais de 69 anos;1
+547;Alcântara;1;1;1;2;1;2;1;1;1;1;1;2;2;2;1;Masculino;Entre 40 e 49 anos;2
+548;Ajuda;3;3;3;2;3;2;2;2;3;3.236413043;3;2;3;3;2.79261025;Masculino;Entre 60 anos e 69 anos;4
+549;Campo de Ourique;4;4;2;2;2;3;2;2;3;4;2;2;5;5;4;Feminino;Mais de 69 anos;5
+550;Olivais;1;1;1;1;1;1;1;1;1;1;1;1;2;2;2;Masculino;Entre 40 e 49 anos;2
+551;Alcântara;2;2;1;5;4;2;2;3;3;3.236413043;2;2;1;2;1;Feminino;Entre 30 e 39 anos;3
+552;Alcântara;2;2;1;3;3;2;3;1;4;3;1;2;4;3;2;Feminino;Entre 30 e 39 anos;3
+553;Carnide;3;2;1;1;2;2;1;1;3;3;3;2;1;1;1;Masculino;Entre 50 e 59 anos;2
+554;Alcântara;3;3;1;4;4;1;1;2;3;4;1;2;1;1;1;Feminino;Entre 50 e 59 anos;3
+555;Misericórdia;1;1;1;2;2;1;1;1;2;2;2;2;2;2;3;Masculino;Entre 60 anos e 69 anos;4
+556;Alcântara;1;2;1;2;1;1;1;1;1;2;2;1;2;2;2;Masculino;Entre 40 e 49 anos;2
+557;Olivais;1;2;1;1;1;1;1;2;1;1;1;1;1;1;2;Feminino;Entre 40 e 49 anos;1
+558;Misericórdia;1;2;1;1;1;1;1;1;1;2;1;1;1;1;2;Feminino;Entre 60 anos e 69 anos;1
+559;Areeiro;1;1;1;1;1;1;1;1;1;1;1;1;4;4;1;Masculino;Entre 30 e 39 anos;1
+560;Alvalade;5;5;2;2;2;2;2;1;4;5;4;3;5;3;4;Masculino;Entre 50 e 59 anos;3
+561;Alcântara;1;2;3;1;1;1;1;1;1;3;1;1;3;3;3;Feminino;Entre 40 e 49 anos;1
+562;Avenidas Novas;3;3;1;1;1;1;1;2;2;3;2;2;3;3;3;Feminino;Entre 40 e 49 anos;2
+563;Alcântara;5;5;4;4;3;3;4;3;5;5;5;4;5;4;4;Feminino;Entre 40 e 49 anos;5
+564;Marvila;1;2;1;1;1;1;2;1;1;1;1;2;2;2;1;Feminino;Entre 50 e 59 anos;2
+565;Alcântara;2;5;2;1;2;4;4;4;1;3;4;4;5;4;5;Feminino;Entre 40 e 49 anos;2
+566;Alcântara;4;4;3;2;3;2;3;3;4;4;3;2;1;2;2;Feminino;Entre 50 e 59 anos;4
+567;Alcântara;2;2;2;2;1;1;2;1;1;3;2;3;1;1;1;Feminino;Entre 40 e 49 anos;3
+568;Avenidas Novas;2;2;1;1;2;1;1;1;2;2;1;1;3;1;2;Masculino;Entre 18 e 29 anos;2
+569;Santa Maria Maior;3;4;1;4;3;1;1;2;4;4;1;2;1;1;4;Masculino;Entre 40 e 49 anos;2
+570;Alcântara;4;3;3;2;4;2;2;3;4;3;2;2;2;2;2;Masculino;Entre 50 e 59 anos;4
+571;Estrela;2;2;1;2;1;1;1;1;1;3;2;2;1;4;1;Feminino;Entre 50 e 59 anos;2
+572;Parque das Nações;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;Masculino;Entre 18 e 29 anos;1
+573;Belém;3;4;2;1;1;1;3;2;1;5;3;1;3;1;5;Masculino;Entre 40 e 49 anos;1
+574;Carnide;4;3;4;4;2;4;2;1;4;5;4;5;2;2;2;Masculino;Entre 18 e 29 anos;4
+575;Ajuda;3;3;3;3;3;2;2;3;2;5;3;1;2;2;1;Feminino;Entre 30 e 39 anos;2
+576;São Domingos de Benfica;1;1;1;2.151202749;1;1;2;1;1;1;1;1;1;1;2;Masculino;Entre 60 anos e 69 anos;1
+577;Carnide;1;2;1;5;4;2;3;2;3;3;1;1;3;2;1;Masculino;Entre 18 e 29 anos;2
+578;Alcântara;4;3;1;1;3;2;1;1;3;3.236413043;3;4;1;2;2;Feminino;Entre 30 e 39 anos;4
+579;Alcântara;1;1;1;1;1;1;1;1;4;4;3;3;1;1;2;Feminino;Entre 40 e 49 anos;2.70608496
+580;Olivais;4;4;4;5;5;2;4;4;4;3;4;4;5;1;1;Masculino;Entre 18 e 29 anos;4
+581;Benfica;3;3;3;2;2;1;2;2;2;3.236413043;2;4;2;3;1;Feminino;Mais de 69 anos;5
+582;Alvalade;5;5;1;5;5;1;1;3;5;5;3;5;5;5;5;Masculino;Entre 30 e 39 anos;3
+583;Ajuda;3;5;3;1;3;1;3;3;4;5;3;2;4;4;5;Feminino;Entre 18 e 29 anos;4
+584;Lumiar;5;3;2;2;3;2;2;2;3;4;2;3;5;4;5;Masculino;Entre 40 e 49 anos;3
+585;Ajuda;2;2;1;1;2;1;2;1;2;3;2;1;2;2;1;Feminino;Entre 40 e 49 anos;2
+586;Benfica;2.671607754;5;3;3;4;4;4;4;4;3.236413043;2.232265446;2.485193622;2.668187001;2.408;2.79261025;Feminino;Entre 60 anos e 69 anos;2.70608496
+587;Alcântara;3;3;1;3;3;1;1;1;2;5;1;3;4;4;3;Feminino;Entre 40 e 49 anos;4
+588;Arroios;1;2;1;1;1;1;2;2;1;2;2;1;1;1;3;Masculino;Entre 50 e 59 anos;1
+589;Areeiro;4;4;2;1;3;4;2;1;4;5;3;4;2;3;4;Feminino;Entre 50 e 59 anos;5
+590;Estrela;1;1;1;1;1;1;1;2;1;3.236413043;1;1;2;1;1;Masculino;Entre 60 anos e 69 anos;1
+591;Estrela;2.671607754;1;1;1;1;1;2;1;1;2;1;1;1;2;2;Masculino;Entre 60 anos e 69 anos;1
+592;Campo de Ourique;1;1;1;1;1;1;1;1;1;2;1;2;1;2;2;Masculino;Entre 30 e 39 anos;2
+593;Estrela;1;1;1;1;1;1;1;3;2;4;4;3;1;1;5;Masculino;Entre 40 e 49 anos;1
+594;Lumiar;2;3;1;3;2;1;1;2;4;3;1;1;1;1;1;Masculino;Entre 18 e 29 anos;1
+595;Campo de Ourique;1;1;1;1;1;1;2;1;1;1;1;3;3;3;3;Masculino;Entre 18 e 29 anos;3
+596;Campo de Ourique;1;1;3;1;1;3;3;1;1;3;1;3;2;3;3;Feminino;Mais de 69 anos;3
+597;Benfica;4;3;2;5;5;3;2;2;1;2;2;3;3;2;4;Masculino;Mais de 69 anos;2
+598;Campo de Ourique;1;1;1;1;1;1;1;1;2;2;1;2;2;2;3;Masculino;Mais de 69 anos;3
+599;São Domingos de Benfica;1;1;1;1;1;1;1;2;2;4;2;3;2;2;3;Feminino;Entre 40 e 49 anos;2
+600;Avenidas Novas;1;3;1;3;2;1;1;4;3;5;3;3;2;2;4;Feminino;Mais de 69 anos;3
+601;Ajuda;3;4;2;3;4;4;4;4;4;3.236413043;3;3;4;4;4;Feminino;Entre 50 e 59 anos;4
+602;Beato;2;4;1;2;2;1;2;2;4;3;1;3;2;4;2;Masculino;Entre 18 e 29 anos;3
+603;Beato;1;1;1;1;1;1;3;3;1;3;2.232265446;3;4;3;5;Feminino;Entre 60 anos e 69 anos;3
+604;Arroios;2;1;1;1;1;1;1;2;1;3.236413043;1;1;2;1;2;Masculino;Entre 60 anos e 69 anos;1
+605;Alcântara;1;1;1;1;1;1;1;1;2;2;1;1;1;1;1;Feminino;Entre 50 e 59 anos;2
+606;Campolide;2;3;1;1;1;1;3;1;1;3;2;2;2;1;3;Prefiro não dizer;Entre 40 e 49 anos;2
+607;Alcântara;2;2;1;1;1;1;1;2;2;3.236413043;1;1;2;3;4;Feminino;Entre 40 e 49 anos;2
+608;Santa Clara;3;3;1;1;1;1;1;1;3;3;3;1;4;4;4;Feminino;Entre 18 e 29 anos;1
+609;Misericórdia;2;2;1;1;1;1;1;2;1;2;1;2;1;1;1;Feminino;Entre 30 e 39 anos;2
+610;Benfica;4;2;4;2;4;1;4;2;2;5;3;3;5;5;5;Feminino;Entre 40 e 49 anos;5
+611;Alcântara;1;2;1;1;1;1;1;4;1;3.236413043;2;2;3;3;2;Feminino;Entre 40 e 49 anos;2
+612;Santo António;2;1;2;1;2;1;2;1;2;2;1;1;1;1;1;Masculino;Mais de 69 anos;1
+613;Alcântara;3;3;3;2;2;2;3;2;4;4;3;4;3;4;4;Feminino;Entre 60 anos e 69 anos;4
+614;Alcântara;3;3;2;2;2;3;2;3;2;3;2;4;4;4;3;Feminino;Entre 60 anos e 69 anos;5
+615;Alcântara;4;4;2;2;2;3;3;4;2;5;3;4;3;4;2;Masculino;Entre 60 anos e 69 anos;5
+616;Alcântara;2;2;1;1;1;1;2;2;2;2;2;2;2;2;1;Feminino;Mais de 69 anos;2
+617;Alcântara;5;4;4;3;4;4;4;4;4;3.236413043;4;4;5;5;2.79261025;Feminino;Mais de 69 anos;5
+618;Alcântara;1;2;1;1;1;2;2;2;1;2;1;1;1;1;2;Feminino;Entre 60 anos e 69 anos;1
+619;Belém;2;1;1;1;2;1;1;1;2;3.236413043;1;1;2;1;1;Feminino;Mais de 69 anos;1
+620;Alcântara;2;4;4;1;2;4;5;1;1;4;2;5;5;5;1;Feminino;Entre 60 anos e 69 anos;5
+621;Campo de Ourique;2;1;4;4;3;1;2;1;3;3.236413043;2.232265446;3;2;2;2.79261025;Masculino;Entre 60 anos e 69 anos;4
+622;Campo de Ourique;1;2;1;1;1;1;1;1;2;3.236413043;2;2;2;2;2.79261025;Feminino;Entre 60 anos e 69 anos;1
+623;Alcântara;2;2;1;1;2;1;2;1;2;3.236413043;2;2;2;1;2;Feminino;Mais de 69 anos;2
+624;Alcântara;1;1;1.760869565;2.151202749;2.06833713;1;2.105922551;1.924571429;1;1;1;1;1;1;2.79261025;Feminino;Mais de 69 anos;1
+625;Areeiro;2;3;2;3;2.06833713;1;2;3;2.672768879;3.236413043;3;2;5;4;3;Masculino;Entre 18 e 29 anos;4
+626;Alcântara;2;3;2;1;2;2;3;1;2;3.236413043;2;2;2;3;2.79261025;Feminino;Mais de 69 anos;2
+627;Estrela;4;3;1;4;2;1;4;1;4;5;3;2;3;2;4;Masculino;Entre 50 e 59 anos;2
+628;Alcântara;2;2;1;1;1;1;1;1;2;1;1;2;2;2;2;Masculino;Entre 60 anos e 69 anos;3
+629;Carnide;1;2;1;1;1;1;1;2;2.672768879;2;1;1;2;1;2;Masculino;Entre 60 anos e 69 anos;1
+630;Arroios;1;2;1;3;1;1;2;2;4;1;1;1;1;2;4;Masculino;Entre 30 e 39 anos;1
+631;Alvalade;1;2;2;1;1;1;1;1;1;2;1;1;3;1;3;Feminino;Entre 60 anos e 69 anos;1
+632;Alcântara;1;2.587628866;1;1;1;1;1;1.924571429;1;3.236413043;1;2.485193622;2.668187001;2.408;2.79261025;Feminino;Mais de 69 anos;2.70608496
+633;Alcântara;1;2;1;1;1;1;2;1;2;2;2;2;2;2;1;Feminino;Mais de 69 anos;2
+634;Avenidas Novas;2;3;1;1;1;1;1;1;2;5;3;1;4;4;5;Masculino;Entre 50 e 59 anos;1
+635;Alcântara;2;2;1;1;2;2;2;1;2;3.236413043;2;2;1;1;2.79261025;Masculino;Entre 60 anos e 69 anos;2
+636;Alcântara;3;5;2;2;4;3;3;2;4;3.236413043;3;4;5;4;2.79261025;Feminino;Entre 60 anos e 69 anos;5
+637;Ajuda;3;3;2;3;3;4;3;2;3;3;2;2;3;3;3;Feminino;Entre 18 e 29 anos;4
+638;Arroios;4;4;4;1;1;1;2;3;3;4;2;3;4;3;2;Feminino;Entre 60 anos e 69 anos;3
+639;Alcântara;2;2;1;1;1;1;1;1;2;3.236413043;1;2;2;1;2.79261025;Feminino;Mais de 69 anos;2
+640;Alcântara;3;1;1;1;1;2;2;2;1;1;2;3;2;2;5;Feminino;Mais de 69 anos;3
+641;Areeiro;1;1;1;1;1;1;1;1;1;2;1;1;2;2;2;Feminino;Entre 50 e 59 anos;1
+642;Alvalade;5;5;5;4;2;3;4;1;5;5;5;5;5;5;5;Feminino;Entre 60 anos e 69 anos;5
+643;Beato;2;1;1;1;1;1;1;2;1;3.236413043;1;2;2;2;1;Feminino;Entre 50 e 59 anos;2
+644;Santa Clara;3;3;2;3;2;2;2;2;2;4;2;2;3;2;4;Feminino;Entre 30 e 39 anos;2
+645;Areeiro;2;1;1;1;1;1;1;1;4;3;4;2;5;1;1;Feminino;Entre 40 e 49 anos;1
+646;Santa Clara;4;3;1;2;1;1;1;1;1;4;3;1;3;1;3;Masculino;Entre 50 e 59 anos;2
+647;Penha de França;2;3;2;3;3;2;1;1;2;4;1;3;1;3;2;Masculino;menos de 18 anos;3
+648;Arroios;3;2;1;1;2;1;1;1;1;1;1;1;1;1;2;Masculino;Mais de 69 anos;2
+649;Alcântara;1;3;1;1;1;1;1;1;1;3.236413043;1;2;2;1;1;Feminino;Mais de 69 anos;3
+650;Misericórdia;2;2;1;1;1;1;1;1;3;4;1;2;1;1;1;Feminino;Entre 50 e 59 anos;2
+651;Estrela;3;3;1;1;2;1;1;2;2;2;2;1;2;2;2;Masculino;Entre 60 anos e 69 anos;1
+652;Parque das Nações;4;1;1;1;1;1;2;1;1;2;1;1;2;1;1;Masculino;Entre 60 anos e 69 anos;1
+653;Campolide;1;1;1;1;1;1;1;1;2;2;1;2;1;1;2;Masculino;Entre 60 anos e 69 anos;1
+654;São Domingos de Benfica;1;1;1;1;1;1;1;1;2;2;1;2;1;1;1;Feminino;Entre 50 e 59 anos;1
+655;Arroios;1;3;2;3;1;1;2;1;4;4;1;2;1;1;1;Masculino;Entre 40 e 49 anos;2
+656;Alvalade;3;4;2;1;2;1;1;1;4;4;1;3;4;2;3;Feminino;Entre 50 e 59 anos;3
+657;Arroios;3;2;1;1;1;1;1;2;2;3.236413043;2;1;1;1;1;Masculino;Entre 30 e 39 anos;1
+658;Arroios;4;5;1;1;1;1;1;1;1;1;1;1;2;2;2;Feminino;Entre 30 e 39 anos;3
+659;Parque das Nações;3;3;3;4;1;2;1;1;1;3;3;3;2;2;3;Masculino;Entre 40 e 49 anos;3
+660;Avenidas Novas;5;5;5;5;5;5;5;5;5;5;5;5;5;5;1;Feminino;Entre 30 e 39 anos;5
+661;Arroios;3;2;2;3;4;3;3;2;4;3.236413043;2;3;3;2;1;Masculino;Entre 18 e 29 anos;3
+662;Alvalade;4;4;1;1;3;1;5;3;3;5;3;1;4;3;4;Feminino;Entre 40 e 49 anos;4
+663;Arroios;1;2;1;1;1;1;1;1;1;3.236413043;2;1;1;2;1;Masculino;Mais de 69 anos;1
+664;São Domingos de Benfica;5;4;3;3;3;2;4;4;4;4;3;4;4;4;4;Feminino;Entre 30 e 39 anos;5
+665;Campolide;1;1;1;1;1;1;1;1;1;1;1;1;4;4;4;Masculino;Mais de 69 anos;1
+666;São Vicente;2;3;1;4;4;2;3;3;3;3;3;2;2;3;3;Feminino;Entre 40 e 49 anos;3
+667;Areeiro;4;5;5;5;5;5;4;5;5;3.236413043;4;5;4;5;5;Masculino;Entre 40 e 49 anos;5
+668;Alvalade;4;3;2;2;2;2;3;2;3;5;4;3;3;2;3;Masculino;Entre 50 e 59 anos;4
+669;Ajuda;4;4;3;3;3;3;4;3;3;4;3;4;4;4;3;Feminino;Entre 50 e 59 anos;4
+670;Penha de França;5;5;3;3;4;3;3;2;4;4;3;4;3;3;4;Masculino;Entre 50 e 59 anos;4
+671;Alcântara;4;2;1;3;3;3;3;4;3;3;3;4;2;2;2;Masculino;Entre 18 e 29 anos;4
+672;Arroios;3;2;1;1;2;3;2;1;3;3.236413043;2;3;3;3;2;Feminino;Mais de 69 anos;4
+673;Arroios;3;3;2;2;2;1;2;1;3;3;3;2;2;2;4;Masculino;Mais de 69 anos;3
+674;Lumiar;4;3;2;1;2;1;2;1;4;5;2;3;4;2;5;Feminino;Entre 50 e 59 anos;2
+675;Areeiro;2;2;1;1;1;2;1;2;2;2;2;2;2;1;2;Feminino;Entre 60 anos e 69 anos;2
+676;Arroios;1;1;1;1;1;2;1;1;2;3.236413043;1;1;1;2;5;Feminino;Entre 60 anos e 69 anos;2
+677;Belém;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;Masculino;Entre 40 e 49 anos;1
+678;Santa Clara;2;1;1;1;1;1;2;1;2;3.236413043;1;1;2;2;2;Masculino;Mais de 69 anos;2
+679;São Vicente;4;3;1;1;1;1;2;2;3;3;3;2;2;1;1;Masculino;Entre 30 e 39 anos;3
+680;Alvalade;4;4;1;5;1;1;1;1;1;2;1;1;4;1;5;Masculino;Entre 40 e 49 anos;2
+681;Benfica;3;3;1;1;2;1;3;1;1;5;3;2;3;4;2;Feminino;Entre 50 e 59 anos;2.70608496
+682;Benfica;3;3;3;2;3;1;2;2;5;4;3;1;5;4;4;Feminino;Entre 50 e 59 anos;3
+683;Campolide;3;4;1;2;1;1;1;1;2;2;2;1;3;1;2;Masculino;Entre 60 anos e 69 anos;2
+684;Arroios;2;3;1;3;1;1;2;1;2;3.236413043;2;1;1;2;2.79261025;Feminino;Entre 60 anos e 69 anos;1
+685;Benfica;1;2;1;1;1;1;2;3;3;3;2;3;3;1;2;Feminino;Entre 50 e 59 anos;4
+686;Estrela;3;4;1;2;1;1;1;2;4;3.236413043;1;1;3;3;3;Feminino;Mais de 69 anos;3
+687;Benfica;1;2;1;1;1;1;1;2;5;5;3;1;2;1;2;Masculino;Entre 50 e 59 anos;1
+688;Campo de Ourique;2;3;1;1;2;1;1;2;1;3;3;2;2;1;3;Feminino;Entre 50 e 59 anos;1
+689;Alcântara;4;4;2;4;3;4;1;2;4;5;2;4;5;4;3;Feminino;Entre 40 e 49 anos;5
+690;Campo de Ourique;1;3;1;1;1;1;1;1;1;2;2;2;1;1;4;Feminino;Entre 50 e 59 anos;1
+691;Benfica;3;5;4;1;2;2;3;3;5;5;4;5;5;5;4;Masculino;Entre 30 e 39 anos;5
+692;Beato;1;3;1;1;2.06833713;1;1;1.924571429;1;3.236413043;3;1;1;1;1;Feminino;Entre 30 e 39 anos;1
+693;São Domingos de Benfica;5;2;2;2;3;3;5;5;1;5;4;4;5;4;4;Feminino;menos de 18 anos;4
+694;Arroios;4;2;2;2.151202749;4;4;5;4;1;3.236413043;2.232265446;2;4;3;2.79261025;Feminino;Entre 40 e 49 anos;5
+695;Santo António;3;2;1;2;4;3;1;3;3;3.236413043;3;2;3;3;3;Feminino;Entre 40 e 49 anos;3
+696;Avenidas Novas;4;3;1;1;3;1;3;1;4;3.236413043;2;1;4;1;1;Feminino;Mais de 69 anos;1
+697;Arroios;3;3;1;1;1;1;1;2;1;3;2;2;2;2;3;Feminino;Entre 50 e 59 anos;1
+698;Arroios;1;2;1;1;1;1;1;1;2;1;1;1;1;1;5;Masculino;Entre 50 e 59 anos;1
+699;Arroios;5;3;1;3;3;1;4;1;3;3;3;1;1;1;5;Masculino;Entre 40 e 49 anos;2
+700;Alvalade;1;1;1;1;1;1;3;1;2;2;1;2;3;1;2;Masculino;Entre 30 e 39 anos;1
+701;Alcântara;4;4;3;3;4;4;4;4;2;3;3;4;4;3;3;Masculino;Entre 30 e 39 anos;5
+702;Marvila;1;1;1;1;1;1;1;1;1;2;1;1;1;1;2;Masculino;Entre 60 anos e 69 anos;2
+703;Arroios;1;3;1;3;3;1;1;1;3;3.236413043;2;2;1;3;1;Masculino;Mais de 69 anos;2
+704;Arroios;4;4;3;3;3;1;2;2;2;3;3;1;3;2;4;Masculino;Entre 40 e 49 anos;2
+705;Avenidas Novas;3;3;3;5;3;1;1;2;3;4;1;1;2;1;1;Masculino;Entre 18 e 29 anos;2
+706;Arroios;5;5;5;1;1;1;5;1;5;5;5;1;5;1;5;Masculino;Entre 50 e 59 anos;1
+707;Avenidas Novas;3;3;2;2;2;1;2;1;2;3;2;3;2;2;2;Masculino;Entre 50 e 59 anos;4
+708;Estrela;2;2;2;2;2;1;2;1;2;2;1;1;2;2;1;Feminino;Entre 50 e 59 anos;1
+709;Campo de Ourique;2;3;3;5;4;2;2;1;4;3;2;4;4;5;3;Masculino;Entre 18 e 29 anos;4
+710;Arroios;2;2;1;5;3;1;1;1;3;3;2;1;2;1;1;Masculino;Entre 18 e 29 anos;1
+711;Beato;4;4;1;1;1;1;1;1;1;1;1;1;1;1;1;Feminino;Entre 40 e 49 anos;1
+712;Arroios;3;2;1;5;4;1;4;3;1;5;3;1;1;1;3;Feminino;Entre 30 e 39 anos;1
+713;Carnide;5;3;2;2;2;2;3;1;4;5;4;4;3;2;3;Feminino;Mais de 69 anos;4
+714;Avenidas Novas;5;3;4;4;4;4;2;1;4;4;2;5;4;3;3;Feminino;Entre 30 e 39 anos;5
+715;Arroios;2;2;2;3;3;1;1;2;2;3;2;1;1;1;2;Feminino;Entre 30 e 39 anos;2
+716;Avenidas Novas;4;2;1;4;1;1;1;2;2;3;3;3;2;2;4;Masculino;Mais de 69 anos;2
+717;Lumiar;3;2;2;4;2;1;2;1;4;5;2;3;2;2;4;Masculino;Entre 40 e 49 anos;4
+718;Estrela;2;1;1;1;1;1;1;1;1;3.236413043;2;2;1;1;1;Feminino;Entre 40 e 49 anos;1
+719;São Vicente;2;1;1;1;2;1;2;2;2;2;2;2;2;1;2;Feminino;Entre 60 anos e 69 anos;2
+720;Arroios;3;2;1;2;1;1;1;2;1;3;3;1;2;2;2;Feminino;Entre 50 e 59 anos;2
+721;Belém;4;2;2;3;4;3;4;3;3;3;4;4;4;3;4;Masculino;Entre 40 e 49 anos;3
+722;Avenidas Novas;2;2;2;1;1;2;2;1;1;2;2;2;2;1;2;Masculino;Entre 60 anos e 69 anos;2
+723;Belém;3;3;2;4;1;1;5;4;4;4;4;1;2;3;2;Masculino;Entre 40 e 49 anos;3
+724;Arroios;2;1;2;1;1;1;1;1;1;2;1;1;1;1;1;Feminino;Entre 50 e 59 anos;1
+725;Campo de Ourique;2;1;1;2;1;1;1;1;2;2;1;2;2;2;2;Masculino;Entre 60 anos e 69 anos;2
+726;Arroios;3;3;1;3;2;1;1;1;2;3;1;4;1;1;2;Feminino;Entre 40 e 49 anos;2
+727;Marvila;3;2;1;4;4;1;1;1;2;3;1;2;4;1;2;Masculino;Entre 40 e 49 anos;3
+728;Penha de França;1;2;1;1;1;1;3;2;3;2;2;2;2;1;2;Feminino;Entre 50 e 59 anos;3
+729;Arroios;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;Feminino;Entre 30 e 39 anos;1
+730;Alcântara;3;1;2;3;2;3;1;3;2;5;2;2;2;2;5;Masculino;Entre 50 e 59 anos;3
+731;Arroios;5;3;3;5;5;1;2;5;1;3.236413043;3;1;3;2;1;Feminino;Entre 30 e 39 anos;3
+732;Arroios;1;2;1;2;1;1;2;1;2;2;2;1;2;1;2;Feminino;Entre 30 e 39 anos;1
+733;Arroios;3;3;1;3;2;1;1;1;1;3;3;1;1;1;4;Feminino;Entre 30 e 39 anos;1
+734;Olivais;1;2;1;2;1;1;1;1;2;2;1;1;1;1;2;Feminino;Entre 50 e 59 anos;2.70608496
+735;Parque das Nações;3;3;2;1;1;4;1;5;3;3.236413043;4;4;3;3;3;Masculino;Entre 18 e 29 anos;2
+736;Avenidas Novas;3;2;2;3;1;1;3;2;3;3;3;1;3;1;3;Masculino;Entre 40 e 49 anos;2
+737;Santo António;4;5;2;2;2;3;2;1;4;5;3;5;5;5;4;Masculino;Entre 40 e 49 anos;5
+738;Avenidas Novas;1;1;1;1;1;1;1;2;1;2;2;1;2;1;1;Feminino;Entre 50 e 59 anos;1
+739;Parque das Nações;2;2;1;1;1;1;1;1;3;3;3;3;2;2;5;Masculino;Entre 40 e 49 anos;2
+740;Avenidas Novas;3;1;1;1;3;3;1;1;3;3;1;3;1;1;3;Feminino;Entre 40 e 49 anos;2
+741;Arroios;1;2;1;2;1;1;2;1;1;3.236413043;1;2;2;2;2;Prefiro não dizer;Entre 40 e 49 anos;1
+742;Belém;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;Feminino;Entre 50 e 59 anos;1
+743;Avenidas Novas;3;2;1;3;1;1;1;1;3;3;1;2;1;3;3;Masculino;Entre 50 e 59 anos;1
+744;Avenidas Novas;1;1;2;1;1;1;1;2;2;3;3;3;3;3;3;Feminino;Entre 50 e 59 anos;1
+745;Avenidas Novas;3;1;1;1;1;1;1;1;3;5;1;1;2;1;4;Feminino;Entre 40 e 49 anos;2
+746;Penha de França;2;3;2;1;1;4;4;3;3;3;2;4;1;2;2;Feminino;Entre 18 e 29 anos;3
+747;Areeiro;4;4;2;1;2;3;2;2;2;3;3;4;2;2;2;Feminino;Entre 50 e 59 anos;3
+748;Arroios;2;3;3;1;1;1;1;1;1;5;3;3;4;4;5;Masculino;Entre 50 e 59 anos;3
+749;Belém;1;1;1;3;4;4;5;1;1;1;1;1;3;3;1;Masculino;Entre 18 e 29 anos;1
+750;Belém;3;3;2;2;2;2;2;2;3;3;2;2;3;3;2;Feminino;Entre 40 e 49 anos;3
+751;Avenidas Novas;2;2;1;2;1;1;3;1;3;3;3;1;3;2;3;Masculino;Entre 30 e 39 anos;1
+752;Belém;3;3;1;1;1;2;2;1;5;5;2;4;4;1;2;Masculino;Entre 40 e 49 anos;2
+753;Arroios;3;5;2;2;1;1;4;1;1;4;4;2;1;1;4;Feminino;Entre 60 anos e 69 anos;1
+754;Belém;1;1;1;1;1;1;1;1;2;1;1;1;1;1;1;Feminino;Entre 50 e 59 anos;1
+755;São Vicente;4;4;2;2;3;2;3;2;4;4;3;3;2;3;3;Feminino;Entre 40 e 49 anos;4
+756;Avenidas Novas;2;5;3;2;1;1;1;1;3;1;1;1;4;1;3;Feminino;Entre 40 e 49 anos;3
+757;Belém;2;1;1;1;1;2;2;3;2;3;2;2;2;1;2;Feminino;Entre 50 e 59 anos;2
+758;Avenidas Novas;3;4;2;3;2;1;1;3;4;5;4;3;4;4;5;Masculino;Entre 18 e 29 anos;3
+759;Avenidas Novas;4;5;3;2;2;2;3;2;3;3.236413043;2;3;3;3;4;Feminino;Entre 18 e 29 anos;3
+760;Arroios;4;3;1;1;2;1;4;3;3;3;2;1;1;1;3;Masculino;Entre 50 e 59 anos;2
+761;Misericórdia;3;3;2;4;3;1;2;2;3;4;2;3;3;3;3;Feminino;Entre 50 e 59 anos;2
+762;Alvalade;2;3;1;1;1;1;2;1;3;3;3;1;2;1;1;Masculino;Entre 60 anos e 69 anos;2
+763;Areeiro;4;3;2;1;2;1;3;1;1;3;2;2;2;4;4;Feminino;Entre 50 e 59 anos;2
+764;Benfica;1;3;1;1;2;1;1;1;2;1;1;2;3;2;1;Feminino;Entre 40 e 49 anos;2
+765;Arroios;2;2;1;1;2;1;1;1;4;4;2;1;3;1;3;Masculino;Entre 40 e 49 anos;2
+766;Penha de França;2;2;1;1;2;1;2;2;3;3.236413043;2;2;2;1;2;Masculino;Entre 40 e 49 anos;2
+767;Penha de França;2;1;1;3;3;3;3;3;4;2;3;2.485193622;2;2;3;Masculino;Entre 50 e 59 anos;2
+768;Arroios;2;2;1;1;1;1;2;1;2;1;2;1;1;1;1;Masculino;Entre 40 e 49 anos;1
+769;Alcântara;1;2;1;1;2;1;2;1;1;2;1;3;3;1;1;Masculino;Entre 60 anos e 69 anos;2
+770;Beato;4;5;2;3;3;2;3;2;4;4;4;2;4;3;3;Masculino;Entre 50 e 59 anos;2
+771;Parque das Nações;2;3;4;1;3;4;5;2;4;3;4;2;4;3;5;Feminino;Entre 60 anos e 69 anos;4
+772;Arroios;4;2;3;3;4;2;1;1;3;4;1;2;2;2;4;Masculino;Entre 50 e 59 anos;3
+773;Arroios;2;2;1;2;2;1;1;1;2;2;1;1;1;1;1;Masculino;Entre 30 e 39 anos;1
+774;Avenidas Novas;2;2;1;2;1;1;1;1;2;5;2;1;4;2;4;Masculino;Entre 40 e 49 anos;2
+775;Arroios;2.671607754;2.587628866;1;1;1;1;4;1;2;4;1;2;1;1;3;Masculino;Entre 50 e 59 anos;2
+776;Alvalade;3;3;2;1;2;2;2;1;3;3;3;2;2;2;2;Masculino;Entre 30 e 39 anos;2
+777;Areeiro;2;1;1;5;3;2;3;1;5;4;1;2;2;1;1;Masculino;Entre 30 e 39 anos;2
+778;Belém;2;3;1;3;1;1;2;1;3;3.236413043;3;2;1;1;1;Feminino;Entre 60 anos e 69 anos;1
+779;Areeiro;3;3;1;1;1;2;2;1;2;4;2;4;2;2;3;Masculino;Entre 40 e 49 anos;2
+780;Arroios;4;1;1;3;1;3;1;1;5;4;3;4;4;3;1;Feminino;Entre 50 e 59 anos;2
+781;Arroios;3;3;2;3;3;3;2;3;3;4;2;3;3;2;3;Feminino;Entre 60 anos e 69 anos;2
+782;Arroios;4;2;2;1;1;1;2;2;2;2;2;1;2;2;5;Feminino;Entre 30 e 39 anos;2
+783;Alvalade;2;4;2;1;3;3;4;3;4;1;3;2;4;2;3;Feminino;Entre 30 e 39 anos;4
+784;Avenidas Novas;1;1;1;1;1;1;1;2;1;2;1;1;1;1;1;Masculino;Mais de 69 anos;1
+785;Carnide;3;3;3;3;2;2;2;1;3;3;3;2;2;2;3;Masculino;Entre 30 e 39 anos;3
+786;Arroios;2;3;1;3;1;1;3;3;1;2;2;1;2;2;2;Feminino;Entre 30 e 39 anos;2
+787;Ajuda;-1;1;1;1;1;1;1;1;1;4;2;4;1;1;3;Feminino;Entre 40 e 49 anos;3
+788;Ajuda;2;1;1;1;1;1;1;1;2;2;1;1;1;1;1;Feminino;Entre 50 e 59 anos;1
+789;Areeiro;4;4;1;2;2;1;2;1;2;3;2;3;2;2;3;Masculino;Entre 30 e 39 anos;3
+790;Areeiro;2;3;2;2;1;1;1;1;3;2;2;1;3;2;2;Masculino;Entre 60 anos e 69 anos;2
+791;Arroios;4;2;1;3;1;1;2;1;3;3.236413043;2;1;1;1;4;Feminino;Entre 30 e 39 anos;1
+792;Arroios;4;4;3;1;4;1;2;1;2;3.236413043;3;1;4;4;5;Masculino;Entre 18 e 29 anos;2
+793;Parque das Nações;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;Feminino;Entre 30 e 39 anos;1
+794;Arroios;2;3;4;4;2;1;2;1;4;3;2;1;1;1;1;Masculino;Entre 30 e 39 anos;1
+795;Parque das Nações;4;4;4;4;4;5;4;4;4;5;5;5;5;5;5;Masculino;Entre 40 e 49 anos;5
+796;São Domingos de Benfica;3;1;1;1;1;1;3;1;2;5;2;1;5;2;1;Feminino;Entre 40 e 49 anos;2
+797;Arroios;3;1;2;2;2;1;2;2;2;2;2;1;1;1;1;Masculino;Entre 50 e 59 anos;2
+798;Santa Clara;2;2;1;2;2;1;2;2;2;1;2;2;2;2;2;Feminino;Entre 30 e 39 anos;2
+799;Areeiro;3;2;1;1;1;1;1;1;2;5;2;1;4;3;5;Feminino;Mais de 69 anos;3
+800;Alvalade;2;3;1;2;2;2;3;1;3;3;2;2;4;3;2;Feminino;Mais de 69 anos;3
+801;Estrela;2;2;1;2;2;1;2.105922551;1;2;3;2;1;3;2;3;Masculino;Entre 60 anos e 69 anos;2
+802;São Domingos de Benfica;3;2;1;1;1;1;1;1;1;3;1;1;1;1;1;Feminino;Entre 30 e 39 anos;3
+803;Benfica;4;4;2;2;3;3;3;3;3;3.236413043;3;3;2;2;3;Feminino;Mais de 69 anos;4
+804;São Domingos de Benfica;4;4;3;4;5;4;4;4;3;4;5;4;5;4;4;Feminino;Entre 40 e 49 anos;5
+805;Carnide;4;3;2;1;1;2;4;4;2;2;1;2;2;2;4;Feminino;Entre 18 e 29 anos;2
+806;Benfica;4;3;2;2;3;2;3;1;3;3.236413043;3;3;4;4;2.79261025;Feminino;Entre 50 e 59 anos;3
+807;São Domingos de Benfica;2;2;1;2;1;1;2;1;2;2;2;2;2;2;1;Feminino;Mais de 69 anos;2
+808;Areeiro;1;1;1;1;3;2;5;1;2;5;3;4;3;2;2;Masculino;Entre 40 e 49 anos;3
+809;Penha de França;3;3;1;4;1;1;1;1;4;2;1;1;1;1;1;Feminino;Entre 30 e 39 anos;1
+810;Alvalade;3;4;2;1;2;2;2;1;3;3.236413043;2;3;3;3;2.79261025;Feminino;Mais de 69 anos;4
+811;Benfica;3;3;2;2;3;3;4;1;4;4;2;2;3;2;2;Masculino;Entre 40 e 49 anos;3
+812;Arroios;3;3;2;4;2;1;1;2;3;3;2;1;2;1;2;Masculino;Entre 30 e 39 anos;2
+813;Arroios;2;1;1;3;1;1;1;3;2;3;1;1;1;1;4;Masculino;Entre 40 e 49 anos;1
+814;Lumiar;1;2.587628866;1.760869565;1;1;1;2;2;1;2;1;1;2;1;2;Masculino;Entre 50 e 59 anos;1
+815;Belém;3;2;1;1;1;1;1;1;3;4;3;1;1;1;3;Feminino;Entre 50 e 59 anos;2
+816;Belém;2;3;3;4;4;2;4;4;4;5;4;3;4;3;2;Masculino;Entre 18 e 29 anos;5
+817;Areeiro;5;3;4;4;2;2;2;1;3;3;4;2;2;1;4;Masculino;Entre 60 anos e 69 anos;4
+818;Arroios;1;1;1;1;1;2;2;1;1;1;2;2;1;2;2;Feminino;Entre 50 e 59 anos;2
+819;Avenidas Novas;4;3;2;2;1;1;2;2;2;3;2;1;1;1;2;Feminino;Entre 50 e 59 anos;2
+820;São Domingos de Benfica;5;1;1;5;5;3;1;3;3;3;1;4;1;3;5;Masculino;Entre 30 e 39 anos;3
+821;Benfica;2;2;3;3;3;1;1;2;2;3;1;2;1;2;2;Masculino;Entre 30 e 39 anos;2
+822;Penha de França;2;1;1;1;2;1;1;1;1;2;1;1;1;1;1;Masculino;Entre 40 e 49 anos;1
+823;Avenidas Novas;1;2;1;1;1;1;1;1;1;3;2;1;1;1;2;Feminino;Entre 50 e 59 anos;1
+824;Beato;1;1;1;2;2;1;2;3;2;3;2;2;1;1;1;Masculino;Entre 60 anos e 69 anos;1
+825;Beato;1;3;1;1;1;1;1;3;1;2;1;2;1;1;3;Feminino;Entre 40 e 49 anos;2
+826;Campolide;3;2;2;3;2;1;1;1;4;3.236413043;2;2;2;2;2.79261025;Feminino;Mais de 69 anos;2
+827;Lumiar;1;1;1;2;2;1;1;1;1;2;1;1;2;1;1;Masculino;Entre 50 e 59 anos;1
+828;Olivais;4;3;2;4;4;2;2;2;3;4;4;4;5;4;5;Masculino;Entre 40 e 49 anos;4
+829;Alvalade;2;3;1;1;1;2;3;1;4;3.236413043;2;2;4;3;2.79261025;Feminino;Entre 50 e 59 anos;2
+830;São Domingos de Benfica;3;1;1;1;1;2;2;1;2;3;2;2;3;3;3;Feminino;Entre 60 anos e 69 anos;3
+831;São Domingos de Benfica;3;4;2;3;2;3;3;1;3;3;3;3;4;4;3;Feminino;Entre 30 e 39 anos;4
+832;Alvalade;3;1;2;5;4;1;1;2;5;5;2;1;4;2;4;Masculino;Entre 30 e 39 anos;4
+833;Marvila;1;3;2;3;1;1;3;4;4;4;4;1;3;1;3;Feminino;Entre 50 e 59 anos;1
+834;São Vicente;2;3;1;5;3;2;1;1;2;3;1;2;2;4;1;Masculino;Entre 30 e 39 anos;3
+835;São Domingos de Benfica;3;2;1;4;3;1;1;1;3;3.236413043;3;2;3;3;3;Masculino;Entre 50 e 59 anos;2
+836;Santo António;1;2;1;1;1;1;1;1;1;3.236413043;1;1;1;1;1;Feminino;Entre 50 e 59 anos;1
+837;Alvalade;3;1;1;1;2;1;1;2;3;2;1;1;2;1;2;Masculino;Entre 60 anos e 69 anos;1
+838;São Vicente;5;5;3;4;5;5;5;3;4;5;5;5;5;5;5;Masculino;Entre 50 e 59 anos;5
+839;São Vicente;3;2;1;3;3;1;2;1;3;3;2;2;2;1;2;Masculino;Entre 40 e 49 anos;3
+840;Alvalade;4;4;3;3;4;3;1;3;4;5;3;5;4;4;5;Feminino;menos de 18 anos;4
+841;São Domingos de Benfica;2;1;1;2;1;1;2;1;3;2;1;1;1;1;1;Masculino;Entre 60 anos e 69 anos;1
+842;São Domingos de Benfica;3;3;1;1;1;1;1;1;3;1;1;1;1;1;2;Feminino;Entre 50 e 59 anos;1
+843;Santa Maria Maior;3;2;1;4;3;1;2;1;3;4;2;2;2;3;3;Masculino;Entre 18 e 29 anos;3
+844;Belém;3;2;1;1;2;1;2;2;2;3;3;2;3;3;3;Feminino;Mais de 69 anos;3
+845;Misericórdia;2;2;1;5;4;1;1;1;1;1;1;1;2;1;1;Feminino;Entre 40 e 49 anos;2
+846;Benfica;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;Masculino;Entre 40 e 49 anos;1
+847;Parque das Nações;3;2.587628866;1;2.151202749;1;1;1;1;2.672768879;3.236413043;1;1;4;3;1;Masculino;Entre 40 e 49 anos;2
+848;Belém;2;3;1;1;3;2;3;1;4;5;3;3;5;2;2;Feminino;Entre 40 e 49 anos;3
+849;Belém;3;3;1;1;1;1;3;3;1;5;3;3;2;2;1;Feminino;Entre 40 e 49 anos;3
+850;Belém;1;3;1;3;4;1;3;3;4;4;3;3;3;2;2;Feminino;Entre 60 anos e 69 anos;4
+851;Belém;4;3;4;2;3;1;2;1;2;3;2;1;5;3;4;Masculino;Entre 50 e 59 anos;4
+852;Lumiar;3;2;1;1;1;1;2;1;4;3;2;3;2;2;1;Feminino;Entre 40 e 49 anos;3
+853;Belém;4;3;1;1;2;2;3;3;4;3;3;4;4;3;3;Feminino;Entre 50 e 59 anos;3
+854;Arroios;1;3;1;1;1;1;1;1;2;1;1;1;3;2;1;Feminino;Entre 50 e 59 anos;1
+855;Belém;3;1;1;3;3;1;3;1;1;1;3;2;3;3;3;Masculino;Entre 18 e 29 anos;2
+856;Areeiro;3;3;2;3;4;2;3;2;2;2;2;3;2;4;2;Feminino;Entre 40 e 49 anos;3
+857;Arroios;3;2;1;3;1;1;2;1;1;3;1;2;1;1;4;Feminino;Entre 30 e 39 anos;3
+858;Santo António;4;2;1;1;1;1;1;1;1;3;1;1;1;1;1;Masculino;Entre 40 e 49 anos;1
+859;Lumiar;1;3;1;1;1;1;1;3;1;3;2;3;4;3;3;Feminino;Entre 60 anos e 69 anos;3
+860;Penha de França;2;3;3;2;3;3;4;3;4;3;3;3;4;4;3;Feminino;Entre 30 e 39 anos;4
+861;Alvalade;3;3;2;1;3;4;2;2;4;4;4;5;4;5;5;Feminino;Entre 60 anos e 69 anos;5
+862;Benfica;4;4;2;2;3;2;3;2;2;3;2;4;5;4;3;Masculino;Entre 50 e 59 anos;4
+863;Marvila;2;2;2;4;1;1;3;3;2;4;5;5;2;2;1;Feminino;Entre 50 e 59 anos;5
+864;Alvalade;2;1;1;1;1;1;1;1;1;2;1;1;1;1;2;Feminino;Entre 60 anos e 69 anos;1
+865;Alvalade;2;2;1;4;4;1;1;1;3;5;2;1;4;1;4;Feminino;Entre 40 e 49 anos;2
+866;Avenidas Novas;3;4;3;3;3;1;2;1;3;3;3;2;2;2;3;;;3
+867;Lumiar;2;2;1;1;3;1;1;2;2;2;1;2;2.668187001;2;1;;;2
+868;Olivais;3;1;1;1;2;1;3;1;2;3;1;1;3;3;1;;;1
+869;Estrela;1;1;1;1;1;1;1;1;1;3.236413043;1;1;4;2;2.79261025;;;1
+870;Avenidas Novas;4;4;2;2;1;1;2;2;2;5;3;3;3;3;2;;;3
+871;Avenidas Novas;3;3;2;1;1;1;1;1;2;3;1;1;2;1;2;;;2
+872;Areeiro;4;5;3;1;1;1;3;1;3;3;3;3;3;1;5;;;3
+873;Estrela;5;5;1;1;1;1;3;1;1;5;2;1;3;5;4;;;2.70608496
+874;Areeiro;3;3;1;4;2;1;3;1;2;3.236413043;3;3;3;2;2.79261025;;;2
+875;Areeiro;3;1;1;1;1;1;1;1;2;3;2;1;1;1;2;;;1
+876;Avenidas Novas;2;4;1;1;2;2;2;3;3;3.236413043;2;3;4;4;3;;;3
+877;Areeiro;3;3;3;2;2;1;2;2;3;3;3;2;4;2;3;;;3
+878;Alcântara;1;2;1;1;1;1;1;1;2;3.236413043;1;1;1;1;2.79261025;;;2.70608496
+879;São Vicente;2;1;1;1;2;1;2;1;3;2;2;2;2;1;1;;;2
+880;Marvila;1;1;1;1;1;1;1;1;1;3;1;1;1;1;1;;;1
+881;São Domingos de Benfica;5;4;2;3;2;2;3;2;3;3;3;2;3;3;3;;;3
+882;Carnide;2;3;2;2;2;2;2;2;2;2;2;2;5;5;5;Masculino;Entre 60 anos e 69 anos;5
+883;Carnide;3;3;2;2;2;3;4;3;2;3.236413043;2;3;2;2;2;Feminino;Entre 30 e 39 anos;3
+884; ;2.671607754;2.587628866;1.760869565;2.151202749;2.06833713;1.993166287;2.105922551;1.924571429;2.672768879;3.236413043;2.232265446;2.485193622;2.668187001;2.408;2.79261025;;;2.70608496
+885; ;2.671607754;2.587628866;1.760869565;2.151202749;2.06833713;1.993166287;2.105922551;1.924571429;2.672768879;3.236413043;2.232265446;2.485193622;2.668187001;2.408;2.79261025;;;2.70608496
+886; ;2.671607754;2.587628866;1.760869565;2.151202749;2.06833713;1.993166287;2.105922551;1.924571429;2.672768879;3.236413043;2.232265446;2.485193622;2.668187001;2.408;2.79261025;;;2.70608496

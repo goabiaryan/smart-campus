@@ -1,0 +1,237 @@
+Park_name,Date,Label,Statistic,Resolution_type,Unit,Value
+P -2_Total,2024-10-01,Entradas ,sum,daily,Veículos,43.0
+P -2_Total,2024-10-02,Entradas ,sum,daily,Veículos,47.0
+P -2_Total,2024-10-03,Entradas ,sum,daily,Veículos,40.0
+P -2_Total,2024-10-04,Entradas ,sum,daily,Veículos,29.0
+P -2_Total,2024-10-07,Entradas ,sum,daily,Veículos,44.0
+P -2_Total,2024-10-08,Entradas ,sum,daily,Veículos,45.0
+P -2_Total,2024-10-09,Entradas ,sum,daily,Veículos,50.0
+P -2_Total,2024-10-10,Entradas ,sum,daily,Veículos,47.0
+P -2_Total,2024-10-11,Entradas ,sum,daily,Veículos,27.0
+P -2_Total,2024-10-14,Entradas ,sum,daily,Veículos,46.0
+P -2_Total,2024-10-15,Entradas ,sum,daily,Veículos,47.0
+P -2_Total,2024-10-16,Entradas ,sum,daily,Veículos,36.0
+P -2_Total,2024-10-17,Entradas ,sum,daily,Veículos,48.0
+P -2_Total,2024-10-18,Entradas ,sum,daily,Veículos,33.0
+P -2_Total,2024-10-21,Entradas ,sum,daily,Veículos,34.0
+P -2_Total,2024-10-22,Entradas ,sum,daily,Veículos,44.0
+P -2_Total,2024-10-23,Entradas ,sum,daily,Veículos,44.0
+P -2_Total,2024-10-24,Entradas ,sum,daily,Veículos,47.0
+P -2_Total,2024-10-25,Entradas ,sum,daily,Veículos,34.0
+P -2_Total,2024-10-28,Entradas ,sum,daily,Veículos,49.0
+P -2_Total,2024-10-29,Entradas ,sum,daily,Veículos,44.0
+P -2_Total,2024-10-30,Entradas ,sum,daily,Veículos,36.0
+P -2_Total,2024-10-31,Entradas ,sum,daily,Veículos,34.0
+P.Ext_Total,2024-10-01,Saídas Total,sum,daily,Veículos,1376.0
+P.Ext_Total,2024-10-02,Saídas Total,sum,daily,Veículos,604.0
+P.Ext_Total,2024-10-03,Saídas Total,sum,daily,Veículos,1383.0
+P.Ext_Total,2024-10-04,Saídas Total,sum,daily,Veículos,408.0
+P.Ext_Total,2024-10-05,Saídas Total,sum,daily,Veículos,26.0
+P.Ext_Total,2024-10-06,Saídas Total,sum,daily,Veículos,29.0
+P.Ext_Total,2024-10-07,Saídas Total,sum,daily,Veículos,546.0
+P.Ext_Total,2024-10-08,Saídas Total,sum,daily,Veículos,1395.0
+P.Ext_Total,2024-10-09,Saídas Total,sum,daily,Veículos,1021.0
+P.Ext_Total,2024-10-10,Saídas Total,sum,daily,Veículos,662.0
+P.Ext_Total,2024-10-11,Saídas Total,sum,daily,Veículos,758.0
+P.Ext_Total,2024-10-12,Saídas Total,sum,daily,Veículos,431.0
+P.Ext_Total,2024-10-13,Saídas Total,sum,daily,Veículos,31.0
+P.Ext_Total,2024-10-14,Saídas Total,sum,daily,Veículos,822.0
+P.Ext_Total,2024-10-15,Saídas Total,sum,daily,Veículos,674.0
+P.Ext_Total,2024-10-16,Saídas Total,sum,daily,Veículos,928.0
+P.Ext_Total,2024-10-17,Saídas Total,sum,daily,Veículos,941.0
+P.Ext_Total,2024-10-18,Saídas Total,sum,daily,Veículos,780.0
+P.Ext_Total,2024-10-19,Saídas Total,sum,daily,Veículos,136.0
+P.Ext_Total,2024-10-20,Saídas Total,sum,daily,Veículos,27.0
+P.Ext_Total,2024-10-21,Saídas Total,sum,daily,Veículos,1152.0
+P.Ext_Total,2024-10-22,Saídas Total,sum,daily,Veículos,587.0
+P.Ext_Total,2024-10-23,Saídas Total,sum,daily,Veículos,1117.0
+P.Ext_Total,2024-10-24,Saídas Total,sum,daily,Veículos,1027.0
+P.Ext_Total,2024-10-25,Saídas Total,sum,daily,Veículos,764.0
+P.Ext_Total,2024-10-26,Saídas Total,sum,daily,Veículos,145.0
+P.Ext_Total,2024-10-27,Saídas Total,sum,daily,Veículos,27.0
+P.Ext_Total,2024-10-28,Saídas Total,sum,daily,Veículos,1014.0
+P.Ext_Total,2024-10-29,Saídas Total,sum,daily,Veículos,701.0
+P.Ext_Total,2024-10-30,Saídas Total,sum,daily,Veículos,902.0
+P.Ext_Total,2024-10-31,Saídas Total,sum,daily,Veículos,746.0
+P -2_Total,2024-10-01,Entradas Total,sum,daily,Veículos,44.0
+P -2_Total,2024-10-02,Entradas Total,sum,daily,Veículos,48.0
+P -2_Total,2024-10-03,Entradas Total,sum,daily,Veículos,40.0
+P -2_Total,2024-10-04,Entradas Total,sum,daily,Veículos,29.0
+P -2_Total,2024-10-07,Entradas Total,sum,daily,Veículos,44.0
+P -2_Total,2024-10-08,Entradas Total,sum,daily,Veículos,46.0
+P -2_Total,2024-10-09,Entradas Total,sum,daily,Veículos,50.0
+P -2_Total,2024-10-10,Entradas Total,sum,daily,Veículos,47.0
+P -2_Total,2024-10-11,Entradas Total,sum,daily,Veículos,28.0
+P -2_Total,2024-10-12,Entradas Total,sum,daily,Veículos,27.0
+P -2_Total,2024-10-14,Entradas Total,sum,daily,Veículos,47.0
+P -2_Total,2024-10-15,Entradas Total,sum,daily,Veículos,47.0
+P -2_Total,2024-10-16,Entradas Total,sum,daily,Veículos,36.0
+P -2_Total,2024-10-17,Entradas Total,sum,daily,Veículos,48.0
+P -2_Total,2024-10-18,Entradas Total,sum,daily,Veículos,33.0
+P -2_Total,2024-10-21,Entradas Total,sum,daily,Veículos,34.0
+P -2_Total,2024-10-22,Entradas Total,sum,daily,Veículos,44.0
+P -2_Total,2024-10-23,Entradas Total,sum,daily,Veículos,48.0
+P -2_Total,2024-10-24,Entradas Total,sum,daily,Veículos,47.0
+P -2_Total,2024-10-25,Entradas Total,sum,daily,Veículos,34.0
+P -2_Total,2024-10-28,Entradas Total,sum,daily,Veículos,49.0
+P -2_Total,2024-10-29,Entradas Total,sum,daily,Veículos,44.0
+P -2_Total,2024-10-30,Entradas Total,sum,daily,Veículos,36.0
+P -2_Total,2024-10-31,Entradas Total,sum,daily,Veículos,34.0
+P -1_Total,2024-10-01,Saídas Total,sum,daily,Veículos,48.0
+P -1_Total,2024-10-02,Saídas Total,sum,daily,Veículos,42.0
+P -1_Total,2024-10-03,Saídas Total,sum,daily,Veículos,35.0
+P -1_Total,2024-10-04,Saídas Total,sum,daily,Veículos,39.0
+P -1_Total,2024-10-07,Saídas Total,sum,daily,Veículos,46.0
+P -1_Total,2024-10-08,Saídas Total,sum,daily,Veículos,53.0
+P -1_Total,2024-10-09,Saídas Total,sum,daily,Veículos,47.0
+P -1_Total,2024-10-10,Saídas Total,sum,daily,Veículos,44.0
+P -1_Total,2024-10-11,Saídas Total,sum,daily,Veículos,39.0
+P -1_Total,2024-10-14,Saídas Total,sum,daily,Veículos,101.0
+P -1_Total,2024-10-15,Saídas Total,sum,daily,Veículos,46.0
+P -1_Total,2024-10-16,Saídas Total,sum,daily,Veículos,48.0
+P -1_Total,2024-10-17,Saídas Total,sum,daily,Veículos,52.0
+P -1_Total,2024-10-18,Saídas Total,sum,daily,Veículos,47.0
+P -1_Total,2024-10-19,Saídas Total,sum,daily,Veículos,11.0
+P -1_Total,2024-10-21,Saídas Total,sum,daily,Veículos,52.0
+P -1_Total,2024-10-22,Saídas Total,sum,daily,Veículos,43.0
+P -1_Total,2024-10-23,Saídas Total,sum,daily,Veículos,58.0
+P -1_Total,2024-10-24,Saídas Total,sum,daily,Veículos,42.0
+P -1_Total,2024-10-25,Saídas Total,sum,daily,Veículos,53.0
+P -1_Total,2024-10-28,Saídas Total,sum,daily,Veículos,48.0
+P -1_Total,2024-10-29,Saídas Total,sum,daily,Veículos,34.0
+P -1_Total,2024-10-30,Saídas Total,sum,daily,Veículos,66.0
+P -1_Total,2024-10-31,Saídas Total,sum,daily,Veículos,35.0
+P -1_Total,2024-10-01,Saídas ,sum,daily,Veículos,42.0
+P -1_Total,2024-10-02,Saídas ,sum,daily,Veículos,37.0
+P -1_Total,2024-10-03,Saídas ,sum,daily,Veículos,34.0
+P -1_Total,2024-10-04,Saídas ,sum,daily,Veículos,35.0
+P -1_Total,2024-10-07,Saídas ,sum,daily,Veículos,40.0
+P -1_Total,2024-10-08,Saídas ,sum,daily,Veículos,50.0
+P -1_Total,2024-10-09,Saídas ,sum,daily,Veículos,45.0
+P -1_Total,2024-10-10,Saídas ,sum,daily,Veículos,42.0
+P -1_Total,2024-10-11,Saídas ,sum,daily,Veículos,38.0
+P -1_Total,2024-10-14,Saídas ,sum,daily,Veículos,104.0
+P -1_Total,2024-10-15,Saídas ,sum,daily,Veículos,44.0
+P -1_Total,2024-10-16,Saídas ,sum,daily,Veículos,44.0
+P -1_Total,2024-10-17,Saídas ,sum,daily,Veículos,52.0
+P -1_Total,2024-10-18,Saídas ,sum,daily,Veículos,46.0
+P -1_Total,2024-10-19,Saídas ,sum,daily,Veículos,1.0
+P -1_Total,2024-10-21,Saídas ,sum,daily,Veículos,47.0
+P -1_Total,2024-10-22,Saídas ,sum,daily,Veículos,42.0
+P -1_Total,2024-10-23,Saídas ,sum,daily,Veículos,51.0
+P -1_Total,2024-10-24,Saídas ,sum,daily,Veículos,41.0
+P -1_Total,2024-10-25,Saídas ,sum,daily,Veículos,48.0
+P -1_Total,2024-10-28,Saídas ,sum,daily,Veículos,46.0
+P -1_Total,2024-10-29,Saídas ,sum,daily,Veículos,34.0
+P -1_Total,2024-10-30,Saídas ,sum,daily,Veículos,65.0
+P -1_Total,2024-10-31,Saídas ,sum,daily,Veículos,34.0
+P.Ext_Total,2024-10-01,Saídas ,sum,daily,Veículos,1355.0
+P.Ext_Total,2024-10-02,Saídas ,sum,daily,Veículos,580.0
+P.Ext_Total,2024-10-03,Saídas ,sum,daily,Veículos,1350.0
+P.Ext_Total,2024-10-04,Saídas ,sum,daily,Veículos,389.0
+P.Ext_Total,2024-10-05,Saídas ,sum,daily,Veículos,19.0
+P.Ext_Total,2024-10-06,Saídas ,sum,daily,Veículos,19.0
+P.Ext_Total,2024-10-07,Saídas ,sum,daily,Veículos,461.0
+P.Ext_Total,2024-10-08,Saídas ,sum,daily,Veículos,1373.0
+P.Ext_Total,2024-10-09,Saídas ,sum,daily,Veículos,1093.0
+P.Ext_Total,2024-10-10,Saídas ,sum,daily,Veículos,635.0
+P.Ext_Total,2024-10-11,Saídas ,sum,daily,Veículos,746.0
+P.Ext_Total,2024-10-12,Saídas ,sum,daily,Veículos,410.0
+P.Ext_Total,2024-10-13,Saídas ,sum,daily,Veículos,27.0
+P.Ext_Total,2024-10-14,Saídas ,sum,daily,Veículos,804.0
+P.Ext_Total,2024-10-15,Saídas ,sum,daily,Veículos,654.0
+P.Ext_Total,2024-10-16,Saídas ,sum,daily,Veículos,915.0
+P.Ext_Total,2024-10-17,Saídas ,sum,daily,Veículos,915.0
+P.Ext_Total,2024-10-18,Saídas ,sum,daily,Veículos,760.0
+P.Ext_Total,2024-10-19,Saídas ,sum,daily,Veículos,119.0
+P.Ext_Total,2024-10-20,Saídas ,sum,daily,Veículos,21.0
+P.Ext_Total,2024-10-21,Saídas ,sum,daily,Veículos,1119.0
+P.Ext_Total,2024-10-22,Saídas ,sum,daily,Veículos,561.0
+P.Ext_Total,2024-10-23,Saídas ,sum,daily,Veículos,1092.0
+P.Ext_Total,2024-10-24,Saídas ,sum,daily,Veículos,872.0
+P.Ext_Total,2024-10-25,Saídas ,sum,daily,Veículos,841.0
+P.Ext_Total,2024-10-26,Saídas ,sum,daily,Veículos,127.0
+P.Ext_Total,2024-10-27,Saídas ,sum,daily,Veículos,21.0
+P.Ext_Total,2024-10-28,Saídas ,sum,daily,Veículos,1046.0
+P.Ext_Total,2024-10-29,Saídas ,sum,daily,Veículos,683.0
+P.Ext_Total,2024-10-30,Saídas ,sum,daily,Veículos,892.0
+P.Ext_Total,2024-10-31,Saídas ,sum,daily,Veículos,715.0
+P -2_Total,2024-10-01,Saídas Total,sum,daily,Veículos,44.0
+P -2_Total,2024-10-02,Saídas Total,sum,daily,Veículos,48.0
+P -2_Total,2024-10-03,Saídas Total,sum,daily,Veículos,40.0
+P -2_Total,2024-10-04,Saídas Total,sum,daily,Veículos,29.0
+P -2_Total,2024-10-07,Saídas Total,sum,daily,Veículos,44.0
+P -2_Total,2024-10-08,Saídas Total,sum,daily,Veículos,46.0
+P -2_Total,2024-10-09,Saídas Total,sum,daily,Veículos,50.0
+P -2_Total,2024-10-10,Saídas Total,sum,daily,Veículos,47.0
+P -2_Total,2024-10-11,Saídas Total,sum,daily,Veículos,28.0
+P -2_Total,2024-10-12,Saídas Total,sum,daily,Veículos,24.0
+P -2_Total,2024-10-14,Saídas Total,sum,daily,Veículos,47.0
+P -2_Total,2024-10-15,Saídas Total,sum,daily,Veículos,47.0
+P -2_Total,2024-10-16,Saídas Total,sum,daily,Veículos,36.0
+P -2_Total,2024-10-17,Saídas Total,sum,daily,Veículos,48.0
+P -2_Total,2024-10-18,Saídas Total,sum,daily,Veículos,34.0
+P -2_Total,2024-10-21,Saídas Total,sum,daily,Veículos,34.0
+P -2_Total,2024-10-22,Saídas Total,sum,daily,Veículos,44.0
+P -2_Total,2024-10-23,Saídas Total,sum,daily,Veículos,47.0
+P -2_Total,2024-10-24,Saídas Total,sum,daily,Veículos,47.0
+P -2_Total,2024-10-25,Saídas Total,sum,daily,Veículos,34.0
+P -2_Total,2024-10-28,Saídas Total,sum,daily,Veículos,49.0
+P -2_Total,2024-10-29,Saídas Total,sum,daily,Veículos,35.0
+P -2_Total,2024-10-30,Saídas Total,sum,daily,Veículos,45.0
+P -2_Total,2024-10-31,Saídas Total,sum,daily,Veículos,34.0
+P.Ext_Total,2024-10-01,Entradas ,sum,daily,Veículos,906.0
+P.Ext_Total,2024-10-02,Entradas ,sum,daily,Veículos,929.0
+P.Ext_Total,2024-10-03,Entradas ,sum,daily,Veículos,888.0
+P.Ext_Total,2024-10-04,Entradas ,sum,daily,Veículos,635.0
+P.Ext_Total,2024-10-05,Entradas ,sum,daily,Veículos,23.0
+P.Ext_Total,2024-10-06,Entradas ,sum,daily,Veículos,23.0
+P.Ext_Total,2024-10-07,Entradas ,sum,daily,Veículos,831.0
+P.Ext_Total,2024-10-08,Entradas ,sum,daily,Veículos,935.0
+P.Ext_Total,2024-10-09,Entradas ,sum,daily,Veículos,932.0
+P.Ext_Total,2024-10-10,Entradas ,sum,daily,Veículos,987.0
+P.Ext_Total,2024-10-11,Entradas ,sum,daily,Veículos,671.0
+P.Ext_Total,2024-10-12,Entradas ,sum,daily,Veículos,128.0
+P.Ext_Total,2024-10-13,Entradas ,sum,daily,Veículos,23.0
+P.Ext_Total,2024-10-14,Entradas ,sum,daily,Veículos,912.0
+P.Ext_Total,2024-10-15,Entradas ,sum,daily,Veículos,899.0
+P.Ext_Total,2024-10-16,Entradas ,sum,daily,Veículos,911.0
+P.Ext_Total,2024-10-17,Entradas ,sum,daily,Veículos,906.0
+P.Ext_Total,2024-10-18,Entradas ,sum,daily,Veículos,757.0
+P.Ext_Total,2024-10-19,Entradas ,sum,daily,Veículos,119.0
+P.Ext_Total,2024-10-20,Entradas ,sum,daily,Veículos,21.0
+P.Ext_Total,2024-10-21,Entradas ,sum,daily,Veículos,855.0
+P.Ext_Total,2024-10-22,Entradas ,sum,daily,Veículos,916.0
+P.Ext_Total,2024-10-23,Entradas ,sum,daily,Veículos,890.0
+P.Ext_Total,2024-10-24,Entradas ,sum,daily,Veículos,908.0
+P.Ext_Total,2024-10-25,Entradas ,sum,daily,Veículos,803.0
+P.Ext_Total,2024-10-26,Entradas ,sum,daily,Veículos,127.0
+P.Ext_Total,2024-10-27,Entradas ,sum,daily,Veículos,20.0
+P.Ext_Total,2024-10-28,Entradas ,sum,daily,Veículos,823.0
+P.Ext_Total,2024-10-29,Entradas ,sum,daily,Veículos,688.0
+P.Ext_Total,2024-10-30,Entradas ,sum,daily,Veículos,899.0
+P.Ext_Total,2024-10-31,Entradas ,sum,daily,Veículos,699.0
+P -1_Total,2024-10-01,Entradas Total,sum,daily,Veículos,47.0
+P -1_Total,2024-10-02,Entradas Total,sum,daily,Veículos,41.0
+P -1_Total,2024-10-03,Entradas Total,sum,daily,Veículos,36.0
+P -1_Total,2024-10-04,Entradas Total,sum,daily,Veículos,39.0
+P -1_Total,2024-10-07,Entradas Total,sum,daily,Veículos,46.0
+P -1_Total,2024-10-08,Entradas Total,sum,daily,Veículos,52.0
+P -1_Total,2024-10-09,Entradas Total,sum,daily,Veículos,48.0
+P -1_Total,2024-10-10,Entradas Total,sum,daily,Veículos,43.0
+P -1_Total,2024-10-11,Entradas Total,sum,daily,Veículos,37.0
+P -1_Total,2024-10-14,Entradas Total,sum,daily,Veículos,65.0
+P -1_Total,2024-10-15,Entradas Total,sum,daily,Veículos,89.0
+P -1_Total,2024-10-16,Entradas Total,sum,daily,Veículos,45.0
+P -1_Total,2024-10-17,Entradas Total,sum,daily,Veículos,54.0
+P -1_Total,2024-10-18,Entradas Total,sum,daily,Veículos,46.0
+P -1_Total,2024-10-19,Entradas Total,sum,daily,Veículos,9.0
+P -1_Total,2024-10-21,Entradas Total,sum,daily,Veículos,56.0
+P -1_Total,2024-10-22,Entradas Total,sum,daily,Veículos,43.0
+P -1_Total,2024-10-23,Entradas Total,sum,daily,Veículos,58.0
+P -1_Total,2024-10-24,Entradas Total,sum,daily,Veículos,42.0
+P -1_Total,2024-10-25,Entradas Total,sum,daily,Veículos,50.0
+P -1_Total,2024-10-28,Entradas Total,sum,daily,Veículos,46.0
+P -1_Total,2024-10-29,Entradas Total,sum,daily,Veículos,45.0
+P -1_Total,2024-10-30,Entradas Total,sum,daily,Veículos,55.0
+P -1_Total,2024-10-31,Entradas Total,sum,daily,Veículos,36.0

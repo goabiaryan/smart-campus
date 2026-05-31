@@ -1,0 +1,5 @@
+Total_active_energy_kwh = SUM('E-Redes Consumo'[Active_energy_kwh])
+
+Total_energy_LT_kwh = CALCULATE([Total_active_energy_kwh], 'E-Redes Consumo'[Tension_level] = "Low Tension")
+
+Total_energy_HT_kwh = CALCULATE([Total_active_energy_kwh], 'E-Redes Consumo'[Tension_level] = "Very High, High and Medium Tensions")

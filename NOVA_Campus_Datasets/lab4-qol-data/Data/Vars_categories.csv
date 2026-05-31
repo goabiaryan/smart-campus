@@ -1,0 +1,16 @@
+﻿Variable;Category
+Satisf_public_transport;Transportation
+Tastif_artistic_events;Culture
+Satisf_accessibility;Transportation
+Satisf_parking;Transportation
+Satisf_police;Security
+Satisf_clean_publicspace;Public Space
+Satisf_noise_level;Environment
+Satisf_quant_billboard;Environment
+Satisf_health_serv;Health
+Satisf_dist_health_house;Health
+Satisf_air_qual;Environment
+Satisf_recycling;Environment
+Satisf_num_greenspaces;Public Space
+Satisf_maint_greenspaces;Public Space
+Satisf_cyclelanes;Transportation

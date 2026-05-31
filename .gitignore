@@ -1,0 +1,11 @@
+.DS_Store
+.ipynb_checkpoints/
+.mplconfig/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Exceed GitHub 100 MB file limit (keep locally)
+NOVA_Campus_Datasets/lab2-mobility-data/gis_osm_buildings_a_free_1.shp
+NOVA_Campus_Datasets/lab2-mobility-data/gis_osm_buildings_a_free_1.dbf

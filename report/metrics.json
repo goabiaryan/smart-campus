@@ -1,0 +1,50 @@
+{
+  "panel_rows": 41750,
+  "n_meters": 10,
+  "date_min": "2024-09-13 00:00:00",
+  "date_max": "2025-08-25 00:00:00",
+  "n_wifi_aps": 22,
+  "model_mae": 30.177,
+  "model_rmse": 380.869,
+  "model_r2": -22.398,
+  "model_role": "exploratory_only_not_used_for_operational_kpis",
+  "waste_frac": 0.0406,
+  "waste_frac_pct": 4.06,
+  "overlap_o2_pct": 4.16,
+  "overlap_o2_hours": 1736,
+  "overlap_o2_excess_kwh": 30550.0,
+  "overlap_o2_legacy_pct": 7.91,
+  "warn_hours": 273,
+  "anomaly_hours": 3340,
+  "anomaly_pct": 8.0,
+  "anomaly_legacy_hours": 9539,
+  "anomaly_legacy_pct": 22.85,
+  "top3_ei_meters": [
+    {
+      "meter": "CAN_PT0002000065178993GD_1",
+      "ei": 0.6
+    },
+    {
+      "meter": "Dynasys_Contador_Reitoria",
+      "ei": 0.42
+    },
+    {
+      "meter": "RAS_PT0002000073742144ZF",
+      "ei": 0.22
+    }
+  ],
+  "bottom3_ei_meters": [
+    {
+      "meter": "Polidesportivo_PT0002000100107598HD_3",
+      "ei": 0.0359
+    },
+    {
+      "meter": "RAS_PT0002000073430647VE",
+      "ei": 0.0028
+    },
+    {
+      "meter": "RAS_PT0002000073430636VB",
+      "ei": 0.0017
+    }
+  ]
+}
